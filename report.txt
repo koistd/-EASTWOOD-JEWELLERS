@@ -1,0 +1,380 @@
+================================================================================
+                    EASTWOOD JEWELLERS - WEBSITE DESIGN REPORT
+================================================================================
+
+Student Report | Web Design and Development
+Website: Eastwood Jewellers (d:\jwells\)
+Date: 2024
+
+================================================================================
+1. INTRODUCTION
+================================================================================
+
+This report describes the design and development of a fully functional website
+for Eastwood Jewellers, a fine jewellery store established in 1987 in New York
+City. The website was built using HTML5, CSS3, and JavaScript with no external
+libraries or frameworks. The goal was to create a professional, aesthetic, and
+user-friendly online presence that reflects the luxury and elegance of the brand
+(Nielsen and Loranger, 2006).
+
+The website consists of three pages: a Homepage (index.html), an About Us page
+(about.html), and a Contact Us page (contact.html). All pages share a consistent
+layout, colour scheme, typography, and navigation structure (Garrett, 2011).
+
+================================================================================
+2. FILE STRUCTURE
+================================================================================
+
+The project is organised into the following file structure:
+
+    d:\jwells\
+    |-- index.html          (Homepage)
+    |-- about.html          (About Us page)
+    |-- contact.html        (Contact Us page)
+    |-- css\
+    |   |-- style.css       (Main stylesheet)
+    |   |-- responsive.css  (Mobile responsiveness stylesheet)
+    |-- js\
+    |   |-- main.js         (JavaScript interactions file)
+    |-- images\             (Images folder - reserved for future use)
+
+Each file contains line-by-line comments explaining what the code does and which
+language it belongs to, as required by best practice documentation standards
+(McFarland, 2011).
+
+================================================================================
+3. TECHNOLOGIES USED
+================================================================================
+
+HTML5
+-----
+HTML5 was used to structure all three pages of the website. Semantic elements
+such as <header>, <nav>, <section>, <footer>, and <form> were used throughout
+to improve readability and accessibility (Duckett, 2011). Every HTML file begins
+with the <!DOCTYPE html> declaration and includes a responsive viewport meta tag
+to support mobile devices.
+
+CSS3
+----
+Two CSS files were created. style.css contains all the main visual styles
+including CSS custom properties (variables), typography, layout grids, buttons,
+cards, and animations. responsive.css contains all media queries for three
+breakpoints: 1024px (tablet), 768px (mobile), and 480px (small mobile). CSS
+Grid and Flexbox were used for all layouts (Coyier, 2022).
+
+JavaScript
+----------
+main.js handles all interactive behaviour on the website. This includes the
+mobile hamburger navigation toggle, sticky header on scroll, hero section
+slideshow that cycles every 4 seconds, contact form validation, newsletter form
+validation, and scroll reveal animations using the Intersection Observer pattern
+(Flanagan, 2020).
+
+SVG (Scalable Vector Graphics)
+-------------------------------
+All images on the website are hand-coded inline SVG illustrations. These include
+jewellery product illustrations (rings, necklaces, bracelets, earrings), the
+brand logo diamond icon, social media icons, contact info icons, team member
+avatars, and a simulated store map. No external image files or icon libraries
+were used (Eisenberg, 2014).
+
+================================================================================
+4. KEY WEBSITE ELEMENTS
+================================================================================
+
+4.1 LOGO
+--------
+The Eastwood Jewellers logo consists of a hand-drawn SVG diamond polygon icon
+paired with the brand name in a serif typeface (Georgia). The logo is present in
+the header of all three pages and also in the footer. It links back to the
+homepage on click. The gold colour (#c9a84c) was chosen to reflect luxury and
+prestige (Wheeler, 2017).
+
+4.2 HEADER AND NAVIGATION MENU
+-------------------------------
+A fixed sticky header sits at the top of every page. It uses a semi-transparent
+dark background with a backdrop blur effect, giving it a modern glass-like
+appearance. The navigation menu contains four links: Home, Collections, About Us,
+and Contact. The active page link is highlighted in gold. An animated gold
+underline appears on hover for each link (Krug, 2014).
+
+On mobile devices, the full navigation is hidden and replaced with a hamburger
+icon (three horizontal bars). When clicked, JavaScript toggles the menu open as
+a full-width dropdown. The hamburger icon animates into an X shape when active.
+
+4.3 HERO SECTION (HOMEPAGE)
+----------------------------
+The homepage features a full-screen hero section that occupies 100% of the
+viewport height. Three background slides with different gradient colour schemes
+cycle automatically every 4 seconds using JavaScript. A decorative SVG diamond
+illustration is positioned on the right side as background art. The hero
+contains a small label, a large serif heading with a gold highlighted word, a
+description paragraph, and two call-to-action buttons. A bouncing scroll arrow
+at the bottom guides users to scroll down (Lindgaard et al., 2006).
+
+4.4 FEATURES ROW
+----------------
+Directly below the hero is a dark features row highlighting four key selling
+points: Free Shipping, Certified Gems, Lifetime Warranty, and Custom Design.
+Each feature has an inline SVG icon in gold, a bold heading, and a short
+description. This section builds trust and communicates value immediately
+(Nielsen and Loranger, 2006).
+
+4.5 COLLECTIONS SECTION (HOMEPAGE)
+------------------------------------
+The collections section displays six jewellery product cards in a three-column
+CSS Grid layout. Each card contains a hand-drawn SVG jewellery illustration,
+a category label, product name, description, price, and an enquiry link. The
+cards include hover effects: a lift animation and a subtle gold image overlay.
+Products featured include:
+
+    - Eternal Diamond Ring (Rings) - From $3,200
+    - Golden Teardrop Pendant (Necklaces) - From $980
+    - Sapphire Tennis Bracelet (Bracelets) - From $2,450
+    - South Sea Pearl Drops (Earrings) - From $1,100
+    - Burmese Ruby Cocktail Ring (Rings) - From $4,800
+    - Classic Gold Bangle (Bracelets) - From $1,650
+
+4.6 TESTIMONIALS SECTION
+-------------------------
+Three customer testimonial cards are displayed in a three-column grid. Each card
+features five gold star SVG icons, an italic customer quote, and the customer
+name. A decorative large quotation mark is positioned in the top corner of each
+card using a CSS pseudo-element. This section adds social proof to the website
+(Cialdini, 2007).
+
+4.7 ABOUT SECTION (HOMEPAGE STRIP AND ABOUT PAGE)
+--------------------------------------------------
+A brief about section appears on the homepage as a two-column layout with stacked
+SVG image layers on one side and brand story text on the other. The stacked image
+technique uses two absolutely positioned SVG illustrations at offset positions to
+create a layered depth effect (Beaird and George, 2014).
+
+The full About Us page (about.html) expands this into four sections:
+
+    - Our Story: Brand history since 1987 with stacked image layers
+    - Core Values: Four value cards (Craftsmanship, Quality, Integrity, Legacy)
+      each with a gold SVG icon, heading, and description
+    - Meet Our Team: Three team member cards with SVG avatar illustrations for
+      Arthur Eastwood (Founder), Sophia Eastwood (Head Designer), and Marcus Webb
+      (Gemologist)
+    - Stats Bar: A dark band showing four key numbers - 37+ Years of Excellence,
+      15K+ Pieces Crafted, 8K+ Happy Customers, 24 Industry Awards
+
+4.8 CONTACT US PAGE
+--------------------
+The Contact Us page (contact.html) contains a two-column layout. The left column
+holds a contact form with fields for Full Name, Email Address, Phone Number,
+Subject (dropdown), and Message. All required fields are marked with a gold
+asterisk. JavaScript validates the form on submission and shows a success or
+error message. The right column displays store contact information (address,
+phone, email, and opening hours) each with an SVG icon, followed by a simulated
+SVG store map with a gold location marker (Wroblewski, 2011).
+
+4.9 PAGE BANNERS
+----------------
+The About Us and Contact Us pages each have a page banner below the header. The
+banner uses three stacked CSS gradient layers with screen blend modes to create
+a rich, deep background with gold glow effects. A breadcrumb navigation shows
+the user their current location within the site hierarchy (Krug, 2014).
+
+4.10 SIDEBAR
+------------
+The CSS sidebar layout (.page-with-sidebar) uses a two-column CSS Grid with the
+main content taking flexible width and the sidebar fixed at 300px. The sidebar
+is sticky, meaning it stays in view as the user scrolls. Sidebar widgets include
+a heading with a gold underline, a list of links with arrow indicators, and a
+newsletter mini-form. The sidebar collapses to full width on mobile (Beaird and
+George, 2014).
+
+4.11 FORMS
+----------
+Two types of forms are used across the website. The contact form (contact.html)
+collects name, email, phone, subject, and message. The newsletter form appears
+on all three pages in the footer and on the homepage in a dedicated newsletter
+band. Both forms use JavaScript validation that checks for empty required fields
+and valid email format using a regular expression. Success and error messages
+are injected dynamically into the DOM and auto-removed after 5 seconds
+(Flanagan, 2020).
+
+4.12 NEWSLETTER SECTION
+------------------------
+A full-width dark newsletter section appears on the homepage between the about
+strip and the footer. It contains a serif heading, a description paragraph, and
+an email input paired with a gold subscribe button. This section encourages
+repeat engagement and email list building (Godin, 2018).
+
+4.13 FOOTER
+-----------
+A consistent footer appears on all three pages. It uses a four-column CSS Grid
+layout containing: brand logo and description with social media icons; quick
+navigation links; services links; and a newsletter subscription form. Below the
+grid is a copyright bar. Social media icons for Instagram, Facebook, and
+Pinterest are hand-drawn inline SVGs. Footer links turn gold on hover
+(Garrett, 2011).
+
+================================================================================
+5. DESIGN PRINCIPLES APPLIED
+================================================================================
+
+5.1 USER-FRIENDLY DESIGN
+-------------------------
+The website uses familiar conventions such as a fixed top navigation, a hero
+banner, a footer, and clear page headings. Navigation is consistent across all
+pages. Active page links are highlighted. Breadcrumbs are used on inner pages.
+The font sizes, line heights, and spacing were chosen for comfortable reading
+(Nielsen and Loranger, 2006).
+
+5.2 CLEAR CALLS TO ACTION
+--------------------------
+Every page contains at least one prominent call to action. The homepage hero has
+two buttons: "Explore Collections" and "Custom Design". Collection cards have
+"Enquire Now" links. The About page has "Visit Our Store". The homepage about
+strip has "Our Story". Buttons use a high-contrast gold colour against dark
+backgrounds to draw the user's eye (Lindgaard et al., 2006).
+
+5.3 WHITE SPACE
+---------------
+Generous white space is used throughout via large section padding (5rem top and
+bottom), wide grid gaps (2rem to 4rem), and comfortable line heights (1.7 to
+1.8). White space prevents the design from feeling cluttered and directs focus
+to key content areas (Lidwell, Holden and Butler, 2010).
+
+5.4 HIGH-QUALITY IMAGES (SVG ILLUSTRATIONS)
+--------------------------------------------
+All visual imagery is created as inline SVG code, meaning images are perfectly
+sharp at any screen size and resolution. Each product card has a unique SVG
+illustration representing the jewellery piece. The stacked image technique on
+the about sections adds visual depth and sophistication (Eisenberg, 2014).
+
+5.5 MOBILE RESPONSIVENESS
+--------------------------
+The website is fully responsive across all screen sizes. Three breakpoints are
+defined in responsive.css:
+
+    - 1024px: Tablet - Collections grid changes to 2 columns, about layout
+      stacks to single column
+    - 768px: Mobile - Navigation replaced by hamburger menu, all grids become
+      single column, hero heading reduces in size, buttons stack vertically,
+      footer columns stack
+    - 480px: Small mobile - Further reduction of font sizes and button padding
+
+The viewport meta tag ensures correct scaling on mobile devices (Marcotte, 2011).
+
+5.6 COLOUR SCHEME AND TYPOGRAPHY
+----------------------------------
+The primary colour palette uses deep blacks and dark backgrounds (#0d0d0d,
+#1a1a1a) with gold accents (#c9a84c) and warm off-white (#f9f5ef). This creates
+an elegant, luxury jewellery brand aesthetic. Headings use Georgia serif font
+for a classic feel. Body text uses Segoe UI sans-serif for clean readability.
+Gold is used consistently for icons, borders, active states, and highlights
+(Wheeler, 2017).
+
+5.7 PERFORMANCE
+---------------
+The JavaScript file is loaded at the bottom of each HTML file before the closing
+</body> tag. This ensures the page content renders before scripts are parsed,
+improving perceived load time. All images are inline SVG so there are no
+external image HTTP requests (Flanagan, 2020).
+
+5.8 ACCESSIBILITY
+-----------------
+Aria-label attributes are used on the hamburger button and social media links.
+All form inputs have associated <label> elements. Colour contrast between text
+and backgrounds meets readability standards. The lang="en" attribute is set on
+the <html> element of all pages (W3C, 2023).
+
+================================================================================
+6. PAGES SUMMARY
+================================================================================
+
+Page 1 - index.html (Homepage)
+    Sections: Header, Hero Slideshow, Features Row, Collections Grid (6 cards),
+              Testimonials (3 cards), About Strip, Newsletter Band, Footer
+
+Page 2 - about.html (About Us)
+    Sections: Header, Page Banner, Our Story, Core Values (4 cards),
+              Meet the Team (3 cards), Stats Bar, Footer
+
+Page 3 - contact.html (Contact Us)
+    Sections: Header, Page Banner, Contact Form, Store Info with Icons,
+              SVG Store Map, Footer
+
+================================================================================
+7. CONCLUSION
+================================================================================
+
+The Eastwood Jewellers website successfully delivers a fully functional,
+aesthetically refined, and mobile-responsive web presence. The design reflects
+the luxury positioning of the brand through consistent use of gold accents, serif
+typography, dark colour schemes, and sophisticated layouts. All key website
+elements have been implemented: a logo, header, navigation menu, hero section,
+product collections, testimonials, about content, contact form, sidebar, footer,
+and newsletter subscription. JavaScript enhances the experience with a hero
+slideshow, mobile navigation, sticky header, form validation, and scroll-reveal
+animations. Every file is documented with line-by-line comments identifying the
+code purpose and language used (McFarland, 2011).
+
+The website meets the core principles of user-friendly web design by providing
+clear calls to action, effective use of white space, high-quality SVG imagery,
+and full mobile responsiveness across all devices and screen sizes
+(Marcotte, 2011; Nielsen and Loranger, 2006).
+
+================================================================================
+8. REFERENCES
+================================================================================
+
+Beaird, J. and George, J. (2014) The Principles of Beautiful Web Design.
+    3rd edn. Melbourne: SitePoint.
+
+Cialdini, R. (2007) Influence: The Psychology of Persuasion. New York:
+    HarperCollins.
+
+Coyier, C. (2022) 'A Complete Guide to CSS Grid', CSS-Tricks [online].
+    Available at: https://css-tricks.com/snippets/css/complete-guide-grid/
+    (Accessed: 1 November 2024).
+
+Duckett, J. (2011) HTML and CSS: Design and Build Websites. Indianapolis:
+    John Wiley and Sons.
+
+Eisenberg, J.D. (2014) SVG Essentials: Producing Scalable Vector Graphics
+    with XML. 2nd edn. Sebastopol: O'Reilly Media.
+
+Flanagan, D. (2020) JavaScript: The Definitive Guide. 7th edn. Sebastopol:
+    O'Reilly Media.
+
+Garrett, J.J. (2011) The Elements of User Experience: User-Centered Design
+    for the Web and Beyond. 2nd edn. Berkeley: New Riders.
+
+Godin, S. (2018) This is Marketing. New York: Portfolio/Penguin.
+
+Krug, S. (2014) Don't Make Me Think, Revisited: A Common Sense Approach to
+    Web Usability. 3rd edn. Berkeley: New Riders.
+
+Lidwell, W., Holden, K. and Butler, J. (2010) Universal Principles of Design.
+    Beverly: Rockport Publishers.
+
+Lindgaard, G., Fernandes, G., Dudek, C. and Brown, J. (2006) 'Attention web
+    designers: You have 50 milliseconds to make a good first impression',
+    Behaviour and Information Technology, 25(2), pp. 115-126.
+
+Marcotte, E. (2011) Responsive Web Design. New York: A Book Apart.
+
+McFarland, D.S. (2011) CSS: The Missing Manual. 3rd edn. Sebastopol:
+    O'Reilly Media.
+
+Nielsen, J. and Loranger, H. (2006) Prioritizing Web Usability. Berkeley:
+    New Riders.
+
+W3C (2023) Web Content Accessibility Guidelines (WCAG) 2.1 [online].
+    Available at: https://www.w3.org/TR/WCAG21/
+    (Accessed: 1 November 2024).
+
+Wheeler, A. (2017) Designing Brand Identity: An Essential Guide for the
+    Whole Branding Team. 5th edn. Hoboken: John Wiley and Sons.
+
+Wroblewski, L. (2011) Mobile First. New York: A Book Apart.
+
+================================================================================
+                              END OF REPORT
+================================================================================

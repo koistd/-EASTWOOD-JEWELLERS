@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<!-- HTML5 document declaration -->
+<html lang="en">
+<head>
+    <!-- Character encoding for the document -->
+    <meta charset="UTF-8">
+    <!-- Responsive viewport meta tag for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page title shown in browser tab -->
+    <title>About Us - Eastwood Jewellers</title>
+    <!-- Link to main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Link to responsive stylesheet -->
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ================================================
+     HEADER - Site-wide header with logo and navigation
+================================================ -->
+<header class="site-header">
+    <!-- Logo area linking back to homepage -->
+    <div class="logo">
+        <!-- SVG diamond icon used as logo mark -->
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" stroke="#c9a84c" stroke-width="2" fill="none"/>
+            <polygon points="20,8 32,16 32,24 20,32 8,24 8,16" stroke="#c9a84c" stroke-width="1" fill="rgba(201,168,76,0.1)"/>
+        </svg>
+        <!-- Store name as text logo -->
+        <a href="index.html" class="logo-text">Eastwood Jewellers</a>
+    </div>
+
+    <!-- Hamburger button shown on mobile - toggled by JavaScript -->
+    <button class="hamburger" aria-label="Toggle navigation">
+        <span></span> <!-- Top bar of hamburger icon -->
+        <span></span> <!-- Middle bar of hamburger icon -->
+        <span></span> <!-- Bottom bar of hamburger icon -->
+    </button>
+
+    <!-- Main navigation menu -->
+    <nav>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#collections">Collections</a></li>
+            <!-- Active class highlights current page -->
+            <li><a href="about.html" class="active">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ================================================
+     PAGE BANNER - Top banner with page title
+================================================ -->
+<section class="page-banner">
+    <!-- Stacked background image layers for depth effect -->
+    <div class="banner-stack">
+        <div class="banner-layer layer1"></div>
+        <div class="banner-layer layer2"></div>
+        <div class="banner-layer layer3"></div>
+    </div>
+    <!-- Overlay darkens the banner for text readability -->
+    <div class="banner-overlay"></div>
+    <!-- Banner heading and breadcrumb -->
+    <div class="banner-content">
+        <h1>About Us</h1>
+        <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; About Us</p>
+    </div>
+</section>
+
+<!-- ================================================
+     OUR STORY SECTION - Brand history and story
+================================================ -->
+<section class="section-pad">
+    <div class="container">
+        <!-- Two column layout: text and stacked images -->
+        <div class="about-layout reveal">
+
+            <!-- LEFT: Brand story text -->
+            <div class="about-text">
+                <span class="eyebrow">Our Story</span>
+                <h2 class="section-title">A Legacy of Craftsmanship Since 1987</h2>
+                <p>Eastwood Jewellers was founded by master goldsmith Arthur Eastwood in the heart of New York City. What began as a small workshop on Eastwood Avenue has grown into one of the most respected fine jewellery destinations on the East Coast.</p>
+                <p>For over three decades, we have been dedicated to one simple belief: that every piece of jewellery should be as unique as the person who wears it. Our craftsmen hand-select every gemstone, ensuring only the finest quality reaches our collection.</p>
+                <p>From engagement rings that begin lifelong journeys to heirloom pieces passed through generations, Eastwood Jewellers is honoured to be part of your most precious moments.</p>
+                <!-- Call to action linking to contact page -->
+                <a href="contact.html" class="btn btn-primary">Visit Our Store</a>
+            </div>
+
+            <!-- RIGHT: Stacked layered images of jewellery -->
+            <div class="about-img-wrap">
+                <!-- Stacked image layers create depth and visual interest -->
+                <div class="img-stack">
+                    <!-- Back image layer (offset behind) -->
+                    <div class="img-stack-back">
+                        <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background fill -->
+                            <rect width="500" height="400" fill="#2a2218"/>
+                            <!-- Decorative ring illustration -->
+                            <ellipse cx="250" cy="200" rx="120" ry="120" stroke="#c9a84c" stroke-width="18" fill="none" opacity="0.5"/>
+                            <ellipse cx="250" cy="200" rx="80" ry="80" stroke="#c9a84c" stroke-width="8" fill="none" opacity="0.3"/>
+                            <!-- Gemstone on top of ring -->
+                            <polygon points="250,100 290,140 250,170 210,140" fill="#c9a84c" opacity="0.6"/>
+                            <!-- Sparkle lines around gemstone -->
+                            <line x1="250" y1="80" x2="250" y2="65" stroke="#c9a84c" stroke-width="2" opacity="0.8"/>
+                            <line x1="270" y1="90" x2="282" y2="78" stroke="#c9a84c" stroke-width="2" opacity="0.8"/>
+                            <line x1="230" y1="90" x2="218" y2="78" stroke="#c9a84c" stroke-width="2" opacity="0.8"/>
+                        </svg>
+                    </div>
+                    <!-- Front image layer (offset in front) -->
+                    <div class="img-stack-front">
+                        <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background fill -->
+                            <rect width="500" height="400" fill="#1a1208"/>
+                            <!-- Necklace pendant illustration -->
+                            <line x1="150" y1="30" x2="250" y2="100" stroke="#c9a84c" stroke-width="3" opacity="0.7"/>
+                            <line x1="350" y1="30" x2="250" y2="100" stroke="#c9a84c" stroke-width="3" opacity="0.7"/>
+                            <!-- Diamond pendant shape -->
+                            <polygon points="250,100 290,160 250,220 210,160" fill="none" stroke="#c9a84c" stroke-width="3"/>
+                            <polygon points="250,120 275,160 250,195 225,160" fill="#c9a84c" opacity="0.4"/>
+                            <!-- Facet lines inside diamond -->
+                            <line x1="250" y1="100" x2="250" y2="220" stroke="#c9a84c" stroke-width="1" opacity="0.4"/>
+                            <line x1="210" y1="160" x2="290" y2="160" stroke="#c9a84c" stroke-width="1" opacity="0.4"/>
+                            <!-- Small decorative dots -->
+                            <circle cx="180" cy="280" r="4" fill="#c9a84c" opacity="0.5"/>
+                            <circle cx="250" cy="300" r="6" fill="#c9a84c" opacity="0.4"/>
+                            <circle cx="320" cy="280" r="4" fill="#c9a84c" opacity="0.5"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     VALUES SECTION - Core values of the brand
+================================================ -->
+<section class="section-pad bg-light">
+    <div class="container">
+        <h2 class="section-title text-center reveal">Our Core Values</h2>
+        <p class="section-sub text-center reveal">The principles that guide every piece we create and every service we offer.</p>
+
+        <!-- Four values displayed in a grid -->
+        <div class="values-grid reveal">
+
+            <!-- Value 1: Craftsmanship -->
+            <div class="value-card">
+                <!-- Hammer and anvil SVG icon -->
+                <div class="value-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+                    </svg>
+                </div>
+                <h3>Craftsmanship</h3>
+                <p>Every piece is hand-crafted by our master jewellers with decades of experience and dedication to perfection.</p>
+            </div>
+
+            <!-- Value 2: Quality -->
+            <div class="value-card">
+                <!-- Shield check SVG icon -->
+                <div class="value-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        <polyline points="9,12 11,14 15,10"/>
+                    </svg>
+                </div>
+                <h3>Quality</h3>
+                <p>We use only ethically sourced, certified gemstones and the finest metals to ensure lasting beauty and value.</p>
+            </div>
+
+            <!-- Value 3: Integrity -->
+            <div class="value-card">
+                <!-- Heart SVG icon -->
+                <div class="value-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                    </svg>
+                </div>
+                <h3>Integrity</h3>
+                <p>Transparent pricing, honest appraisals, and genuine relationships with every customer who walks through our doors.</p>
+            </div>
+
+            <!-- Value 4: Legacy -->
+            <div class="value-card">
+                <!-- Award star SVG icon -->
+                <div class="value-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="8" r="6"/>
+                        <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+                    </svg>
+                </div>
+                <h3>Legacy</h3>
+                <p>We create heirloom pieces meant to be treasured and passed down through generations of your family.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     TEAM SECTION - Meet the team
+================================================ -->
+<section class="section-pad">
+    <div class="container">
+        <h2 class="section-title text-center reveal">Meet Our Team</h2>
+        <p class="section-sub text-center reveal">The talented artisans and specialists behind every Eastwood piece.</p>
+
+        <!-- Team member cards in a grid -->
+        <div class="team-grid reveal">
+
+            <!-- Team Member 1 -->
+            <div class="team-card">
+                <!-- Illustrated avatar using SVG -->
+                <div class="team-avatar">
+                    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="60" cy="60" r="60" fill="#2a2218"/>
+                        <!-- Head -->
+                        <circle cx="60" cy="45" r="22" fill="#c9a84c" opacity="0.7"/>
+                        <!-- Body silhouette -->
+                        <ellipse cx="60" cy="100" rx="32" ry="24" fill="#c9a84c" opacity="0.5"/>
+                    </svg>
+                </div>
+                <h4>Arthur Eastwood</h4>
+                <span class="team-role">Founder & Master Goldsmith</span>
+                <p>With 40 years of experience, Arthur's vision and skill are at the heart of every Eastwood piece.</p>
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="team-card">
+                <div class="team-avatar">
+                    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="60" cy="60" r="60" fill="#1a1a2e"/>
+                        <circle cx="60" cy="45" r="22" fill="#c9a84c" opacity="0.7"/>
+                        <ellipse cx="60" cy="100" rx="32" ry="24" fill="#c9a84c" opacity="0.5"/>
+                    </svg>
+                </div>
+                <h4>Sophia Eastwood</h4>
+                <span class="team-role">Head Designer</span>
+                <p>Sophia blends classical techniques with modern aesthetics to create timeless jewellery collections.</p>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="team-card">
+                <div class="team-avatar">
+                    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="60" cy="60" r="60" fill="#18241a"/>
+                        <circle cx="60" cy="45" r="22" fill="#c9a84c" opacity="0.7"/>
+                        <ellipse cx="60" cy="100" rx="32" ry="24" fill="#c9a84c" opacity="0.5"/>
+                    </svg>
+                </div>
+                <h4>Marcus Webb</h4>
+                <span class="team-role">Gemologist</span>
+                <p>Marcus hand-selects every stone in our collection, ensuring only the finest quality gems are used.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     STATS SECTION - Key numbers and achievements
+================================================ -->
+<section class="section-pad bg-dark stats-section">
+    <div class="container">
+        <!-- Stats displayed in a row of four -->
+        <div class="stats-row reveal">
+
+            <!-- Stat 1: Years in business -->
+            <div class="stat-item">
+                <span class="stat-number">37+</span>
+                <span class="stat-label">Years of Excellence</span>
+            </div>
+
+            <!-- Stat 2: Pieces crafted -->
+            <div class="stat-item">
+                <span class="stat-number">15K+</span>
+                <span class="stat-label">Pieces Crafted</span>
+            </div>
+
+            <!-- Stat 3: Happy customers -->
+            <div class="stat-item">
+                <span class="stat-number">8K+</span>
+                <span class="stat-label">Happy Customers</span>
+            </div>
+
+            <!-- Stat 4: Awards received -->
+            <div class="stat-item">
+                <span class="stat-number">24</span>
+                <span class="stat-label">Industry Awards</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     FOOTER - Site-wide footer
+================================================ -->
+<footer class="site-footer">
+    <div class="container">
+        <!-- Four column footer grid -->
+        <div class="footer-grid">
+
+            <!-- Column 1: Brand -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="footer-logo-icon">
+                        <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" stroke="#c9a84c" stroke-width="2" fill="none"/>
+                    </svg>
+                    <span>Eastwood Jewellers</span>
+                </div>
+                <p class="footer-desc">Crafting timeless pieces since 1987. Every jewel tells a story.</p>
+                <!-- Social media icon links -->
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Pinterest">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#collections">Collections</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Services -->
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Custom Design</a></li>
+                    <li><a href="#">Jewellery Repair</a></li>
+                    <li><a href="#">Ring Sizing</a></li>
+                    <li><a href="#">Engraving</a></li>
+                    <li><a href="#">Appraisals</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Newsletter -->
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for exclusive offers and new arrivals.</p>
+                <form id="newsletter-form" class="newsletter-form-wrap" novalidate>
+                    <input type="email" id="newsletter-email" placeholder="Your email address">
+                    <button type="submit" class="btn btn-gold">Subscribe</button>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- Footer bottom copyright bar -->
+        <div class="footer-bottom">
+            <p>&copy; 2024 Eastwood Jewellers. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Link to main JavaScript file -->
+<script src="js/main.js"></script>
+
+</body>
+</html>

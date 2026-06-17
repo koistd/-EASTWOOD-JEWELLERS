@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<!-- HTML5 document declaration -->
+<html lang="en">
+<head>
+    <!-- Character encoding for the document -->
+    <meta charset="UTF-8">
+    <!-- Responsive viewport meta tag for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page description for search engines -->
+    <meta name="description" content="Eastwood Jewellers - Fine jewellery crafted with passion since 1987. Rings, necklaces, bracelets and custom designs.">
+    <!-- Page title shown in browser tab -->
+    <title>Eastwood Jewellers - Fine Jewellery Since 1987</title>
+    <!-- Link to main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Link to responsive stylesheet -->
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ================================================
+     HEADER - Fixed top navigation bar
+================================================ -->
+<header class="site-header">
+    <!-- Logo: SVG icon + brand name -->
+    <div class="logo">
+        <!-- Inline SVG diamond logo icon -->
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Outer diamond polygon shape -->
+            <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" stroke="#c9a84c" stroke-width="2" fill="none"/>
+            <!-- Inner diamond polygon for depth -->
+            <polygon points="20,8 32,16 32,24 20,32 8,24 8,16" stroke="#c9a84c" stroke-width="1" fill="rgba(201,168,76,0.1)"/>
+        </svg>
+        <!-- Brand name link back to homepage -->
+        <a href="index.html" class="logo-text">Eastwood Jewellers</a>
+    </div>
+
+    <!-- Hamburger toggle button - visible only on mobile via CSS -->
+    <button class="hamburger" aria-label="Toggle navigation">
+        <span></span> <!-- Top hamburger bar -->
+        <span></span> <!-- Middle hamburger bar -->
+        <span></span> <!-- Bottom hamburger bar -->
+    </button>
+
+    <!-- Main site navigation -->
+    <nav>
+        <ul class="nav-menu">
+            <!-- Active class on current page link -->
+            <li><a href="index.html" class="active">Home</a></li>
+            <!-- Anchor link to collections section on same page -->
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ================================================
+     HERO SECTION - Full screen hero with slideshow
+================================================ -->
+<section class="hero">
+
+    <!-- Three background slides cycled by JavaScript -->
+    <!-- Slide 1: Dark warm gradient background -->
+    <div class="hero-slide hero-slide-1"></div>
+    <!-- Slide 2: Dark navy gradient background -->
+    <div class="hero-slide hero-slide-2"></div>
+    <!-- Slide 3: Dark forest gradient background -->
+    <div class="hero-slide hero-slide-3"></div>
+
+    <!-- Semi-transparent overlay for text contrast -->
+    <div class="hero-overlay"></div>
+
+    <!-- Decorative SVG jewellery illustration on right side -->
+    <svg class="hero-art" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <!-- Large outer decorative ring circle -->
+        <circle cx="200" cy="200" r="180" stroke="#c9a84c" stroke-width="1" fill="none" opacity="0.4"/>
+        <!-- Medium inner decorative ring circle -->
+        <circle cx="200" cy="200" r="140" stroke="#c9a84c" stroke-width="0.5" fill="none" opacity="0.3"/>
+        <!-- Diamond shape in the center -->
+        <polygon points="200,60 300,150 300,250 200,340 100,250 100,150" stroke="#c9a84c" stroke-width="1.5" fill="rgba(201,168,76,0.05)" opacity="0.6"/>
+        <!-- Inner diamond facet lines -->
+        <line x1="200" y1="60" x2="200" y2="340" stroke="#c9a84c" stroke-width="0.5" opacity="0.3"/>
+        <line x1="100" y1="150" x2="300" y2="250" stroke="#c9a84c" stroke-width="0.5" opacity="0.3"/>
+        <line x1="100" y1="250" x2="300" y2="150" stroke="#c9a84c" stroke-width="0.5" opacity="0.3"/>
+        <!-- Sparkle dots around diamond -->
+        <circle cx="200" cy="30" r="3" fill="#c9a84c" opacity="0.5"/>
+        <circle cx="370" cy="200" r="2" fill="#c9a84c" opacity="0.4"/>
+        <circle cx="200" cy="370" r="3" fill="#c9a84c" opacity="0.5"/>
+        <circle cx="30" cy="200" r="2" fill="#c9a84c" opacity="0.4"/>
+        <!-- Small sparkle crosses -->
+        <line x1="350" y1="60" x2="350" y2="70" stroke="#c9a84c" stroke-width="1.5" opacity="0.5"/>
+        <line x1="345" y1="65" x2="355" y2="65" stroke="#c9a84c" stroke-width="1.5" opacity="0.5"/>
+        <line x1="60" y1="330" x2="60" y2="340" stroke="#c9a84c" stroke-width="1.5" opacity="0.4"/>
+        <line x1="55" y1="335" x2="65" y2="335" stroke="#c9a84c" stroke-width="1.5" opacity="0.4"/>
+    </svg>
+
+    <!-- Hero text content centered on screen -->
+    <div class="hero-content">
+        <!-- Small label above main heading -->
+        <span class="hero-label">Est. 1987 &nbsp;&bull;&nbsp; New York</span>
+        <!-- Main hero heading with gold highlight word -->
+        <h1>Where Every Jewel<br>Tells a <span>Story</span></h1>
+        <!-- Hero description paragraph -->
+        <p>Handcrafted fine jewellery for life's most precious moments. Discover our curated collections of rings, necklaces, and bespoke designs.</p>
+        <!-- Hero call-to-action buttons -->
+        <div class="hero-buttons">
+            <!-- Primary CTA scrolls to collections section -->
+            <a href="#collections" class="btn btn-primary">Explore Collections</a>
+            <!-- Secondary CTA links to custom design inquiry -->
+            <a href="contact.html" class="btn btn-outline">Custom Design</a>
+        </div>
+    </div>
+
+    <!-- Scroll down indicator at bottom of hero -->
+    <div class="hero-scroll">
+        <span>Scroll</span>
+        <!-- Animated chevron arrow pointing down -->
+        <div class="scroll-arrow"></div>
+    </div>
+
+</section>
+
+<!-- ================================================
+     FEATURES ROW - Three trust highlights below hero
+================================================ -->
+<section class="features-section">
+    <div class="features-row reveal">
+
+        <!-- Feature 1: Free shipping -->
+        <div class="feature-item">
+            <!-- Delivery truck SVG icon -->
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="1" y="3" width="15" height="13" rx="1"/>
+                    <path d="M16 8h4l3 3v5h-7V8z"/>
+                    <circle cx="5.5" cy="18.5" r="2.5"/>
+                    <circle cx="18.5" cy="18.5" r="2.5"/>
+                </svg>
+            </div>
+            <div>
+                <h4>Free Shipping</h4>
+                <p>Complimentary delivery on all orders over $500</p>
+            </div>
+        </div>
+
+        <!-- Feature 2: Certified gems -->
+        <div class="feature-item">
+            <!-- Certificate/award SVG icon -->
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="12" cy="8" r="6"/>
+                    <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+                </svg>
+            </div>
+            <div>
+                <h4>Certified Gems</h4>
+                <p>All stones are ethically sourced and GIA certified</p>
+            </div>
+        </div>
+
+        <!-- Feature 3: Lifetime warranty -->
+        <div class="feature-item">
+            <!-- Shield SVG icon -->
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    <polyline points="9,12 11,14 15,10"/>
+                </svg>
+            </div>
+            <div>
+                <h4>Lifetime Warranty</h4>
+                <p>Every piece comes with our lifetime craftsmanship guarantee</p>
+            </div>
+        </div>
+
+        <!-- Feature 4: Custom design -->
+        <div class="feature-item">
+            <!-- Pen tool SVG icon -->
+            <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                    <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                    <path d="M2 2l7.586 7.586"/>
+                    <circle cx="11" cy="11" r="2"/>
+                </svg>
+            </div>
+            <div>
+                <h4>Custom Design</h4>
+                <p>Bespoke pieces crafted to your exact specifications</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================================================
+     COLLECTIONS SECTION - Product card grid
+================================================ -->
+<section class="collections-section section-pad" id="collections">
+    <div class="container">
+        <!-- Section heading -->
+        <h2 class="section-title text-center reveal">Our Collections</h2>
+        <!-- Gold decorative divider line -->
+        <div class="title-divider"></div>
+        <!-- Section subtitle -->
+        <p class="section-sub text-center reveal">Each piece is a testament to our master craftsmen's dedication to beauty, quality, and timeless elegance.</p>
+
+        <!-- Six product cards in a 3-column grid -->
+        <div class="collection-grid reveal">
+
+            <!-- Card 1: Diamond Engagement Ring -->
+            <div class="collection-card">
+                <!-- Card image area with stacked SVG illustration -->
+                <div class="card-img">
+                    <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Dark background -->
+                        <rect width="400" height="260" fill="#1a1208"/>
+                        <!-- Ring band circle -->
+                        <ellipse cx="200" cy="160" rx="70" ry="70" stroke="#c9a84c" stroke-width="14" fill="none"/>
+                        <!-- Inner ring shine -->
+                        <ellipse cx="200" cy="160" rx="50" ry="50" stroke="rgba(201,168,76,0.2)" stroke-width="4" fill="none"/>
+                        <!-- Diamond gemstone on top of ring -->
+                        <polygon points="200,60 230,90 200,115 170,90" fill="#c9a84c" opacity="0.9"/>
+                        <!-- Diamond facet lines -->
+                        <line x1="200" y1="60" x2="200" y2="115" stroke="#fff" stroke-width="0.8" opacity="0.4"/>
+                        <line x1="170" y1="90" x2="230" y2="90" stroke="#fff" stroke-width="0.8" opacity="0.4"/>
+                        <line x1="170" y1="90" x2="200" y2="115" stroke="#fff" stroke-width="0.8" opacity="0.3"/>
+                        <line x1="230" y1="90" x2="200" y2="115" stroke="#fff" stroke-width="0.8" opacity="0.3"/>
+                        <!-- Sparkle lines -->
+                        <line x1="200" y1="38" x2="200" y2="28" stroke="#c9a84c" stroke-width="2"/>
+                        <line x1="215" y1="44" x2="222" y2="36" stroke="#c9a84c" stroke-width="1.5"/>
+                        <line x1="185" y1="44" x2="178" y2="36" stroke="#c9a84c" stroke-width="1.5"/>
+                        <!-- Decorative dots -->
+                        <circle cx="110" cy="50" r="3" fill="#c9a84c" opacity="0.4"/>
+                        <circle cx="290" cy="210" r="2" fill="#c9a84c" opacity="0.3"/>
+                        <circle cx="320" cy="70" r="2" fill="#c9a84c" opacity="0.4"/>
+                    </svg>
+                </div>
+                <!-- Card text content -->
+                <div class="card-body">
+                    <p class="card-category">Rings</p>
+                    <h3>Eternal Diamond Ring</h3>
+                    <p>A brilliant-cut solitaire diamond set in 18k white gold. The pinnacle of engagement ring design.</p>
+                    <div class="card-footer">
+                        <span class="card-price">From $3,200</span>
+                        <a href="contact.html" class="card-link">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Gold Necklace -->
+            <div class="collection-card">
+                <div class="card-img">
+                    <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Dark navy background -->
+                        <rect width="400" height="260" fill="#0f1a2e"/>
+                        <!-- Necklace chain arc -->
+                        <path d="M 80 60 Q 200 180 320 60" stroke="#c9a84c" stroke-width="3" fill="none" opacity="0.8"/>
+                        <!-- Chain detail dots -->
+                        <circle cx="110" cy="85" r="3" fill="#c9a84c" opacity="0.7"/>
+                        <circle cx="145" cy="115" r="3" fill="#c9a84c" opacity="0.7"/>
+                        <circle cx="180" cy="138" r="3" fill="#c9a84c" opacity="0.7"/>
+                        <circle cx="200" cy="145" r="3" fill="#c9a84c" opacity="0.7"/>
+                        <circle cx="220" cy="138" r="3" fill="#c9a84c" opacity="0.7"/>
+                        <circle cx="255" cy="115" r="3" fill="#c9a84c" opacity="0.7"/>
+                        <circle cx="290" cy="85" r="3" fill="#c9a84c" opacity="0.7"/>
+                        <!-- Pendant drop line -->
+                        <line x1="200" y1="145" x2="200" y2="185" stroke="#c9a84c" stroke-width="2.5"/>
+                        <!-- Teardrop pendant shape -->
+                        <ellipse cx="200" cy="200" rx="18" ry="22" fill="#c9a84c" opacity="0.85"/>
+                        <!-- Pendant facet line -->
+                        <line x1="200" y1="182" x2="200" y2="218" stroke="#fff" stroke-width="0.8" opacity="0.4"/>
+                        <!-- Background sparkles -->
+                        <circle cx="80" cy="180" r="2" fill="#c9a84c" opacity="0.3"/>
+                        <circle cx="330" cy="150" r="3" fill="#c9a84c" opacity="0.3"/>
+                        <circle cx="150" cy="220" r="2" fill="#c9a84c" opacity="0.2"/>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Necklaces</p>
+                    <h3>Golden Teardrop Pendant</h3>
+                    <p>An 18k yellow gold teardrop pendant suspended from a fine trace chain. Timeless and versatile.</p>
+                    <div class="card-footer">
+                        <span class="card-price">From $980</span>
+                        <a href="contact.html" class="card-link">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Sapphire Bracelet -->
+            <div class="collection-card">
+                <div class="card-img">
+                    <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Dark green background -->
+                        <rect width="400" height="260" fill="#0a1410"/>
+                        <!-- Bracelet oval shape -->
+                        <ellipse cx="200" cy="140" rx="130" ry="60" stroke="#c9a84c" stroke-width="10" fill="none" opacity="0.7"/>
+                        <!-- Gemstone settings on bracelet - evenly spaced -->
+                        <circle cx="100" cy="112" r="9" fill="#4a7fc1" opacity="0.9"/>
+                        <circle cx="100" cy="112" r="6" fill="#6fa3e0"/>
+                        <circle cx="145" cy="88" r="9" fill="#4a7fc1" opacity="0.9"/>
+                        <circle cx="145" cy="88" r="6" fill="#6fa3e0"/>
+                        <circle cx="200" cy="82" r="9" fill="#4a7fc1" opacity="0.9"/>
+                        <circle cx="200" cy="82" r="6" fill="#6fa3e0"/>
+                        <circle cx="255" cy="88" r="9" fill="#4a7fc1" opacity="0.9"/>
+                        <circle cx="255" cy="88" r="6" fill="#6fa3e0"/>
+                        <circle cx="300" cy="112" r="9" fill="#4a7fc1" opacity="0.9"/>
+                        <circle cx="300" cy="112" r="6" fill="#6fa3e0"/>
+                        <!-- Gem highlight dots -->
+                        <circle cx="97" cy="109" r="2" fill="#fff" opacity="0.5"/>
+                        <circle cx="142" cy="85" r="2" fill="#fff" opacity="0.5"/>
+                        <circle cx="197" cy="79" r="2" fill="#fff" opacity="0.5"/>
+                        <!-- Background sparkle dots -->
+                        <circle cx="60" cy="200" r="2" fill="#c9a84c" opacity="0.3"/>
+                        <circle cx="340" cy="60" r="2" fill="#c9a84c" opacity="0.3"/>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Bracelets</p>
+                    <h3>Sapphire Tennis Bracelet</h3>
+                    <p>A continuous line of vivid blue sapphires set in 18k white gold. Effortlessly elegant.</p>
+                    <div class="card-footer">
+                        <span class="card-price">From $2,450</span>
+                        <a href="contact.html" class="card-link">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Pearl Earrings -->
+            <div class="collection-card">
+                <div class="card-img">
+                    <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Dark warm background -->
+                        <rect width="400" height="260" fill="#1a1208"/>
+                        <!-- Left earring hook -->
+                        <path d="M 140 40 Q 130 70 140 100" stroke="#c9a84c" stroke-width="3" fill="none"/>
+                        <!-- Left earring drop line -->
+                        <line x1="140" y1="100" x2="140" y2="150" stroke="#c9a84c" stroke-width="2"/>
+                        <!-- Left pearl -->
+                        <circle cx="140" cy="170" r="22" fill="#f0ece4" opacity="0.95"/>
+                        <!-- Left pearl highlight -->
+                        <circle cx="133" cy="163" r="6" fill="#fff" opacity="0.4"/>
+                        <!-- Right earring hook -->
+                        <path d="M 260 40 Q 270 70 260 100" stroke="#c9a84c" stroke-width="3" fill="none"/>
+                        <!-- Right earring drop line -->
+                        <line x1="260" y1="100" x2="260" y2="150" stroke="#c9a84c" stroke-width="2"/>
+                        <!-- Right pearl -->
+                        <circle cx="260" cy="170" r="22" fill="#f0ece4" opacity="0.95"/>
+                        <!-- Right pearl highlight -->
+                        <circle cx="253" cy="163" r="6" fill="#fff" opacity="0.4"/>
+                        <!-- Gold caps on top of pearls -->
+                        <ellipse cx="140" cy="150" rx="8" ry="4" fill="#c9a84c"/>
+                        <ellipse cx="260" cy="150" rx="8" ry="4" fill="#c9a84c"/>
+                        <!-- Background dots -->
+                        <circle cx="80" cy="220" r="2" fill="#c9a84c" opacity="0.3"/>
+                        <circle cx="320" cy="40" r="2" fill="#c9a84c" opacity="0.3"/>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Earrings</p>
+                    <h3>South Sea Pearl Drops</h3>
+                    <p>Lustrous South Sea pearls suspended from 18k gold hooks. A classic of understated luxury.</p>
+                    <div class="card-footer">
+                        <span class="card-price">From $1,100</span>
+                        <a href="contact.html" class="card-link">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5: Ruby Ring -->
+            <div class="collection-card">
+                <div class="card-img">
+                    <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Dark navy background -->
+                        <rect width="400" height="260" fill="#0f0a1a"/>
+                        <!-- Ring band -->
+                        <ellipse cx="200" cy="160" rx="65" ry="65" stroke="#c9a84c" stroke-width="12" fill="none"/>
+                        <!-- Ruby stone setting -->
+                        <polygon points="200,65 228,92 218,128 182,128 172,92" fill="#c0392b" opacity="0.9"/>
+                        <!-- Ruby highlight facet -->
+                        <polygon points="200,72 220,93 212,118 188,118 180,93" fill="#e74c3c" opacity="0.5"/>
+                        <!-- Ruby shine dot -->
+                        <circle cx="192" cy="88" r="5" fill="#fff" opacity="0.3"/>
+                        <!-- Setting prongs -->
+                        <line x1="172" y1="92" x2="165" y2="82" stroke="#c9a84c" stroke-width="2.5"/>
+                        <line x1="228" y1="92" x2="235" y2="82" stroke="#c9a84c" stroke-width="2.5"/>
+                        <line x1="200" y1="65" x2="200" y2="56" stroke="#c9a84c" stroke-width="2.5"/>
+                        <!-- Sparkle dots -->
+                        <circle cx="300" cy="60" r="3" fill="#c9a84c" opacity="0.4"/>
+                        <circle cx="90" cy="200" r="2" fill="#c9a84c" opacity="0.3"/>
+                        <circle cx="330" cy="200" r="2" fill="#c9a84c" opacity="0.3"/>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Rings</p>
+                    <h3>Burmese Ruby Cocktail Ring</h3>
+                    <p>A vivid Burmese ruby encircled by a halo of white diamonds in 18k rose gold. Bold and striking.</p>
+                    <div class="card-footer">
+                        <span class="card-price">From $4,800</span>
+                        <a href="contact.html" class="card-link">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6: Gold Bangle -->
+            <div class="collection-card">
+                <div class="card-img">
+                    <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Dark background -->
+                        <rect width="400" height="260" fill="#12100a"/>
+                        <!-- Outer bangle ring -->
+                        <circle cx="200" cy="130" r="90" stroke="#c9a84c" stroke-width="16" fill="none" opacity="0.9"/>
+                        <!-- Inner bangle ring for thickness effect -->
+                        <circle cx="200" cy="130" r="74" stroke="#a07830" stroke-width="2" fill="none" opacity="0.4"/>
+                        <!-- Engraved pattern dots on bangle -->
+                        <circle cx="200" cy="40" r="4" fill="#c9a84c"/>
+                        <circle cx="276" cy="62" r="3" fill="#c9a84c" opacity="0.8"/>
+                        <circle cx="310" cy="130" r="4" fill="#c9a84c"/>
+                        <circle cx="276" cy="198" r="3" fill="#c9a84c" opacity="0.8"/>
+                        <circle cx="200" cy="220" r="4" fill="#c9a84c"/>
+                        <circle cx="124" cy="198" r="3" fill="#c9a84c" opacity="0.8"/>
+                        <circle cx="90" cy="130" r="4" fill="#c9a84c"/>
+                        <circle cx="124" cy="62" r="3" fill="#c9a84c" opacity="0.8"/>
+                        <!-- Background sparkle dots -->
+                        <circle cx="50" cy="50" r="2" fill="#c9a84c" opacity="0.3"/>
+                        <circle cx="350" cy="210" r="2" fill="#c9a84c" opacity="0.3"/>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Bracelets</p>
+                    <h3>Classic Gold Bangle</h3>
+                    <p>A solid 22k yellow gold bangle with hand-engraved detailing. A timeless wardrobe staple.</p>
+                    <div class="card-footer">
+                        <span class="card-price">From $1,650</span>
+                        <a href="contact.html" class="card-link">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     TESTIMONIALS SECTION - Customer reviews
+================================================ -->
+<section class="testimonials-section section-pad">
+    <div class="container">
+        <h2 class="section-title text-center reveal">What Our Clients Say</h2>
+        <div class="title-divider"></div>
+
+        <!-- Three testimonial cards -->
+        <div class="testimonials-grid reveal">
+
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card">
+                <!-- Five gold stars -->
+                <div class="stars">
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                </div>
+                <p>The engagement ring Eastwood crafted for us was absolutely breathtaking. The attention to detail and quality of the diamond was beyond anything we had seen elsewhere.</p>
+                <span class="testimonial-author">James & Claire M.</span>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card">
+                <div class="stars">
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                </div>
+                <p>I had a custom necklace designed for my mother's 70th birthday. The team at Eastwood listened to every detail and delivered something truly magical. She cried with joy.</p>
+                <span class="testimonial-author">Sophia R.</span>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card">
+                <div class="stars">
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    <svg viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                </div>
+                <p>Exceptional service from start to finish. The ruby cocktail ring I purchased is a showstopper. Eastwood Jewellers is the only place I trust for fine jewellery.</p>
+                <span class="testimonial-author">Victoria L.</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     ABOUT STRIP - Brief about section on homepage
+================================================ -->
+<section class="section-pad bg-light">
+    <div class="container">
+        <div class="about-layout reveal">
+
+            <!-- LEFT: Stacked SVG image layers -->
+            <div class="about-img-wrap">
+                <div class="img-stack">
+                    <!-- Back layer: workshop illustration -->
+                    <div class="img-stack-back">
+                        <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="500" height="400" fill="#2a2218"/>
+                            <!-- Workbench surface -->
+                            <rect x="50" y="250" width="400" height="20" fill="#c9a84c" opacity="0.3"/>
+                            <!-- Tools on bench -->
+                            <line x1="100" y1="250" x2="90" y2="180" stroke="#c9a84c" stroke-width="4" opacity="0.5"/>
+                            <line x1="150" y1="250" x2="155" y2="170" stroke="#c9a84c" stroke-width="3" opacity="0.4"/>
+                            <!-- Ring being worked on -->
+                            <circle cx="280" cy="220" r="40" stroke="#c9a84c" stroke-width="10" fill="none" opacity="0.6"/>
+                            <circle cx="280" cy="220" r="25" stroke="#c9a84c" stroke-width="4" fill="none" opacity="0.3"/>
+                            <!-- Magnifying glass -->
+                            <circle cx="380" cy="180" r="30" stroke="#c9a84c" stroke-width="3" fill="none" opacity="0.5"/>
+                            <line x1="402" y1="202" x2="420" y2="220" stroke="#c9a84c" stroke-width="4" opacity="0.5"/>
+                            <!-- Light beam from above -->
+                            <polygon points="250,0 310,0 320,100 240,100" fill="#c9a84c" opacity="0.04"/>
+                        </svg>
+                    </div>
+                    <!-- Front layer: jewellery showcase illustration -->
+                    <div class="img-stack-front">
+                        <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="500" height="400" fill="#1a1208"/>
+                            <!-- Display stand -->
+                            <rect x="160" y="280" width="180" height="10" rx="5" fill="#c9a84c" opacity="0.5"/>
+                            <rect x="230" y="220" width="40" height="60" fill="#c9a84c" opacity="0.3"/>
+                            <!-- Necklace on display -->
+                            <path d="M 130 120 Q 250 220 370 120" stroke="#c9a84c" stroke-width="3" fill="none" opacity="0.8"/>
+                            <!-- Diamond pendant -->
+                            <polygon points="250,220 272,244 250,262 228,244" fill="#c9a84c" opacity="0.9"/>
+                            <line x1="250" y1="220" x2="250" y2="262" stroke="#fff" stroke-width="0.8" opacity="0.4"/>
+                            <line x1="228" y1="244" x2="272" y2="244" stroke="#fff" stroke-width="0.8" opacity="0.4"/>
+                            <!-- Sparkle around pendant -->
+                            <line x1="250" y1="205" x2="250" y2="196" stroke="#c9a84c" stroke-width="2"/>
+                            <line x1="260" y1="210" x2="267" y2="203" stroke="#c9a84c" stroke-width="1.5"/>
+                            <line x1="240" y1="210" x2="233" y2="203" stroke="#c9a84c" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT: About text content -->
+            <div class="about-text">
+                <span class="eyebrow">Our Heritage</span>
+                <h2 class="section-title">Crafted With Passion for Over Three Decades</h2>
+                <p>Founded in 1987 by master goldsmith Arthur Eastwood, our store has been a cornerstone of New York's fine jewellery scene for over 37 years.</p>
+                <p>Every piece that leaves our workshop carries with it the dedication, skill, and artistry of our craftsmen. We believe jewellery should be more than an accessory — it should be a legacy.</p>
+                <!-- CTA to about page -->
+                <a href="about.html" class="btn btn-primary">Our Story</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     NEWSLETTER SECTION - Email subscription band
+================================================ -->
+<section class="newsletter-section reveal">
+    <div class="container">
+        <!-- Newsletter heading -->
+        <h2>Join the Eastwood Circle</h2>
+        <!-- Newsletter description -->
+        <p>Subscribe to receive exclusive offers, new collection previews, and jewellery care tips delivered to your inbox.</p>
+        <!-- Newsletter form - validated by JavaScript -->
+        <form id="newsletter-form" class="newsletter-form-wrap" novalidate>
+            <!-- Email input field -->
+            <input type="email" id="newsletter-email" placeholder="Enter your email address">
+            <!-- Subscribe button -->
+            <button type="submit" class="btn btn-gold">Subscribe</button>
+        </form>
+    </div>
+</section>
+
+<!-- ================================================
+     FOOTER - Site-wide footer with four columns
+================================================ -->
+<footer class="site-footer">
+    <div class="container">
+        <!-- Footer four column grid -->
+        <div class="footer-grid">
+
+            <!-- Column 1: Brand info and social links -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <!-- Footer SVG diamond logo -->
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="footer-logo-icon">
+                        <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" stroke="#c9a84c" stroke-width="2" fill="none"/>
+                    </svg>
+                    <span>Eastwood Jewellers</span>
+                </div>
+                <!-- Brand tagline -->
+                <p class="footer-desc">Crafting timeless pieces since 1987. Every jewel tells a story worth passing down.</p>
+                <!-- Social media icon links -->
+                <div class="social-links">
+                    <!-- Instagram SVG icon -->
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <!-- Facebook SVG icon -->
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                        </svg>
+                    </a>
+                    <!-- Pinterest SVG icon -->
+                    <a href="#" aria-label="Pinterest">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick navigation links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#collections">Collections</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Services links -->
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="contact.html">Custom Design</a></li>
+                    <li><a href="contact.html">Jewellery Repair</a></li>
+                    <li><a href="contact.html">Ring Sizing</a></li>
+                    <li><a href="contact.html">Engraving</a></li>
+                    <li><a href="contact.html">Appraisals</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Footer newsletter form -->
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for exclusive offers and new arrivals.</p>
+                <!-- Footer newsletter form -->
+                <form id="newsletter-form-footer" class="newsletter-form-wrap" novalidate>
+                    <input type="email" id="newsletter-email-footer" placeholder="Your email address">
+                    <button type="submit" class="btn btn-gold">Subscribe</button>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- Footer bottom copyright bar -->
+        <div class="footer-bottom">
+            <p>&copy; 2024 Eastwood Jewellers. All rights reserved.</p>
+        </div>
+
+    </div>
+</footer>
+
+<!-- Link to main JavaScript file - loaded at end for performance -->
+<script src="js/main.js"></script>
+
+</body>
+</html>

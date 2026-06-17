@@ -1,0 +1,266 @@
+/* ================================================
+   responsive.css - Eastwood Jewellers
+   CSS file for mobile and tablet responsiveness
+   Handles all media queries and breakpoints
+================================================ */
+
+/* -----------------------------------------------
+   TABLET BREAKPOINT - screens 1024px and below
+----------------------------------------------- */
+@media (max-width: 1024px) {
+
+    /* Reduce hero heading font size on tablets */
+    .hero-content h1 {
+        font-size: 2.8rem; /* Smaller heading for tablet screens */
+    }
+
+    /* Stack collection grid to 2 columns on tablet */
+    .collection-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 equal columns */
+    }
+
+    /* Stack about layout to single column */
+    .about-layout {
+        grid-template-columns: 1fr; /* Single column layout */
+    }
+
+    /* Stack sidebar below main content */
+    .page-with-sidebar {
+        grid-template-columns: 1fr; /* Remove sidebar column */
+    }
+
+    /* Move sidebar below main content area */
+    .sidebar {
+        order: 2; /* Sidebar appears after main content */
+    }
+
+    /* Main content takes full width */
+    .main-content {
+        order: 1; /* Main content appears first */
+    }
+}
+
+/* -----------------------------------------------
+   MOBILE BREAKPOINT - screens 768px and below
+----------------------------------------------- */
+@media (max-width: 768px) {
+
+    /* ---- HEADER ---- */
+
+    /* Reduce header padding on mobile */
+    .site-header {
+        padding: 0 1rem; /* Less horizontal padding */
+    }
+
+    /* Make logo smaller on mobile */
+    .logo-text {
+        font-size: 1.4rem; /* Smaller logo text */
+    }
+
+    /* Show hamburger menu icon on mobile */
+    .hamburger {
+        display: flex; /* Show the hamburger button */
+    }
+
+    /* Hide the nav menu by default on mobile */
+    .nav-menu {
+        display: none;              /* Hidden by default */
+        flex-direction: column;     /* Stack links vertically */
+        position: absolute;         /* Position over content */
+        top: 70px;                  /* Below the header */
+        left: 0;                    /* Align to left edge */
+        width: 100%;                /* Full width dropdown */
+        background-color: #1a1a1a; /* Dark background */
+        padding: 1rem 0;            /* Vertical padding */
+        z-index: 999;               /* Above other content */
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3); /* Drop shadow */
+    }
+
+    /* Show nav menu when open class is added by JavaScript */
+    .nav-menu.open {
+        display: flex; /* Show the menu when toggled */
+    }
+
+    /* Style each nav link for mobile */
+    .nav-menu li {
+        width: 100%;        /* Full width items */
+        text-align: center; /* Center the text */
+    }
+
+    /* Add padding to nav links on mobile */
+    .nav-menu a {
+        padding: 0.85rem 1rem;  /* Comfortable tap target */
+        display: block;          /* Block for full width click */
+        border-bottom: 1px solid rgba(255,255,255,0.08); /* Divider line */
+    }
+
+    /* ---- HERO SECTION ---- */
+
+    /* Reduce hero height on mobile */
+    .hero {
+        height: 85vh; /* Slightly shorter hero */
+    }
+
+    /* Reduce hero heading size on mobile */
+    .hero-content h1 {
+        font-size: 2rem; /* Smaller heading */
+    }
+
+    /* Reduce hero paragraph size on mobile */
+    .hero-content p {
+        font-size: 1rem; /* Normal paragraph size */
+    }
+
+    /* Stack hero buttons vertically on mobile */
+    .hero-buttons {
+        flex-direction: column; /* Stack buttons */
+        align-items: center;    /* Center align */
+        gap: 0.75rem;           /* Space between buttons */
+    }
+
+    /* Full width buttons on mobile */
+    .hero-buttons .btn {
+        width: 100%;         /* Full width */
+        max-width: 260px;    /* But not too wide */
+        text-align: center;  /* Center text */
+    }
+
+    /* ---- SECTIONS ---- */
+
+    /* Reduce section padding on mobile */
+    .section-pad {
+        padding: 3rem 1rem; /* Less padding on small screens */
+    }
+
+    /* Reduce section heading size on mobile */
+    .section-title {
+        font-size: 1.7rem; /* Smaller section heading */
+    }
+
+    /* ---- COLLECTION GRID ---- */
+
+    /* Single column collection grid on mobile */
+    .collection-grid {
+        grid-template-columns: 1fr; /* One column */
+        gap: 1.5rem;                /* Space between cards */
+    }
+
+    /* ---- FEATURES ROW ---- */
+
+    /* Stack feature items vertically on mobile */
+    .features-row {
+        flex-direction: column; /* Stack vertically */
+        gap: 1.5rem;            /* Space between items */
+    }
+
+    /* ---- TESTIMONIALS ---- */
+
+    /* Single column testimonials on mobile */
+    .testimonials-grid {
+        grid-template-columns: 1fr; /* One column */
+    }
+
+    /* ---- ABOUT PAGE ---- */
+
+    /* Reduce about image height on mobile */
+    .about-img-wrap img {
+        height: 280px;      /* Shorter image */
+        object-fit: cover;  /* Maintain aspect ratio */
+    }
+
+    /* Stack values grid to single column on mobile */
+    .values-grid {
+        grid-template-columns: 1fr; /* One column */
+    }
+
+    /* Stack team grid to single column on mobile */
+    .team-grid {
+        grid-template-columns: 1fr; /* One column */
+    }
+
+    /* ---- CONTACT PAGE ---- */
+
+    /* Stack contact layout on mobile */
+    .contact-layout {
+        grid-template-columns: 1fr; /* Single column */
+        gap: 2rem;                  /* Space between sections */
+    }
+
+    /* ---- FOOTER ---- */
+
+    /* Stack footer columns on mobile */
+    .footer-grid {
+        grid-template-columns: 1fr; /* Single column */
+        gap: 2rem;                  /* Space between columns */
+        text-align: center;         /* Center all footer text */
+    }
+
+    /* Center footer social icons on mobile */
+    .social-links {
+        justify-content: center; /* Center icons */
+    }
+
+    /* Center footer list items on mobile */
+    .footer-col ul {
+        padding-left: 0; /* Remove left padding */
+    }
+
+    /* ---- PAGE BANNER ---- */
+
+    /* Reduce page banner heading on mobile */
+    .page-banner h1 {
+        font-size: 2rem; /* Smaller heading */
+    }
+
+    /* ---- SIDEBAR ---- */
+
+    /* Full width sidebar on mobile */
+    .sidebar {
+        width: 100%; /* Take full width */
+    }
+
+    /* ---- NEWSLETTER ---- */
+
+    /* Stack newsletter form on mobile */
+    .newsletter-form-wrap {
+        flex-direction: column; /* Stack input and button */
+        gap: 0.75rem;           /* Space between elements */
+    }
+
+    /* Full width newsletter input on mobile */
+    .newsletter-form-wrap input {
+        width: 100%; /* Full width input */
+    }
+}
+
+/* -----------------------------------------------
+   SMALL MOBILE BREAKPOINT - screens 480px and below
+----------------------------------------------- */
+@media (max-width: 480px) {
+
+    /* Further reduce hero heading on very small screens */
+    .hero-content h1 {
+        font-size: 1.6rem; /* Very small heading */
+    }
+
+    /* Reduce logo size on very small screens */
+    .logo-text {
+        font-size: 1.2rem; /* Compact logo */
+    }
+
+    /* Reduce section title on very small screens */
+    .section-title {
+        font-size: 1.4rem; /* Compact section title */
+    }
+
+    /* Reduce page banner heading on very small screens */
+    .page-banner h1 {
+        font-size: 1.6rem; /* Compact banner heading */
+    }
+
+    /* Reduce button font size on very small screens */
+    .btn {
+        font-size: 0.85rem; /* Smaller button text */
+        padding: 0.65rem 1.4rem; /* Less padding */
+    }
+}

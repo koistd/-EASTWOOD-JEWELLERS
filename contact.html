@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<!-- HTML5 document declaration -->
+<html lang="en">
+<head>
+    <!-- Character encoding for the document -->
+    <meta charset="UTF-8">
+    <!-- Responsive viewport meta tag for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page title shown in browser tab -->
+    <title>Contact Us - Eastwood Jewellers</title>
+    <!-- Link to main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Link to responsive stylesheet -->
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ================================================
+     HEADER - Site-wide header with logo and navigation
+================================================ -->
+<header class="site-header">
+    <!-- Logo area linking back to homepage -->
+    <div class="logo">
+        <!-- SVG diamond icon used as logo mark -->
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" stroke="#c9a84c" stroke-width="2" fill="none"/>
+            <polygon points="20,8 32,16 32,24 20,32 8,24 8,16" stroke="#c9a84c" stroke-width="1" fill="rgba(201,168,76,0.1)"/>
+        </svg>
+        <!-- Store name as text logo -->
+        <a href="index.html" class="logo-text">Eastwood Jewellers</a>
+    </div>
+
+    <!-- Hamburger button shown on mobile - toggled by JavaScript -->
+    <button class="hamburger" aria-label="Toggle navigation">
+        <span></span> <!-- Top bar of hamburger icon -->
+        <span></span> <!-- Middle bar of hamburger icon -->
+        <span></span> <!-- Bottom bar of hamburger icon -->
+    </button>
+
+    <!-- Main navigation menu -->
+    <nav>
+        <ul class="nav-menu">
+            <!-- Navigation links to each page -->
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#collections">Collections</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <!-- Active class highlights current page -->
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ================================================
+     PAGE BANNER - Top banner with page title
+================================================ -->
+<section class="page-banner">
+    <!-- Stacked background image layers for depth effect -->
+    <div class="banner-stack">
+        <div class="banner-layer layer1"></div> <!-- Back layer -->
+        <div class="banner-layer layer2"></div> <!-- Middle layer -->
+        <div class="banner-layer layer3"></div> <!-- Front layer -->
+    </div>
+    <!-- Overlay darkens the banner for text readability -->
+    <div class="banner-overlay"></div>
+    <!-- Banner text content -->
+    <div class="banner-content">
+        <h1>Contact Us</h1>
+        <!-- Breadcrumb navigation showing page hierarchy -->
+        <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Contact Us</p>
+    </div>
+</section>
+
+<!-- ================================================
+     CONTACT SECTION - Contact form and info
+================================================ -->
+<section class="section-pad contact-section">
+    <div class="container">
+        <!-- Section heading -->
+        <h2 class="section-title text-center reveal">Get In Touch</h2>
+        <!-- Section subtitle -->
+        <p class="section-sub text-center reveal">We would love to hear from you. Visit us, call us, or send a message below.</p>
+
+        <!-- Two column layout: form on left, info on right -->
+        <div class="contact-layout reveal">
+
+            <!-- LEFT: Contact Form -->
+            <div class="contact-form-wrap">
+                <h3>Send Us a Message</h3>
+                <!-- Contact form - validation handled by JavaScript -->
+                <form id="contact-form" novalidate>
+
+                    <!-- Name field row -->
+                    <div class="form-group">
+                        <label for="name">Full Name <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" required>
+                    </div>
+
+                    <!-- Email field row -->
+                    <div class="form-group">
+                        <label for="email">Email Address <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+
+                    <!-- Phone field row (optional) -->
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+1 (000) 000-0000">
+                    </div>
+
+                    <!-- Subject dropdown row -->
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject">
+                            <option value="">Select a subject</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="custom">Custom Design</option>
+                            <option value="repair">Jewellery Repair</option>
+                            <option value="order">Order Inquiry</option>
+                        </select>
+                    </div>
+
+                    <!-- Message textarea row -->
+                    <div class="form-group">
+                        <label for="message">Message <span class="required">*</span></label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <!-- Submit button -->
+                    <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                </form>
+            </div>
+
+            <!-- RIGHT: Contact Information and Map -->
+            <div class="contact-info-wrap">
+                <h3>Visit Our Store</h3>
+
+                <!-- Individual contact info items with SVG icons -->
+                <div class="contact-item">
+                    <!-- Location pin SVG icon -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                        <circle cx="12" cy="9" r="2.5"/>
+                    </svg>
+                    <div>
+                        <!-- Store address -->
+                        <strong>Our Address</strong>
+                        <p>142 Eastwood Avenue, Suite 5<br>New York, NY 10001</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <!-- Phone SVG icon -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                    </svg>
+                    <div>
+                        <!-- Phone number -->
+                        <strong>Phone</strong>
+                        <p>+1 (212) 555-0192</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <!-- Email envelope SVG icon -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                    <div>
+                        <!-- Email address -->
+                        <strong>Email</strong>
+                        <p>hello@eastwoodjewellers.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <!-- Clock SVG icon for opening hours -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12,6 12,12 16,14"/>
+                    </svg>
+                    <div>
+                        <!-- Store opening hours -->
+                        <strong>Opening Hours</strong>
+                        <p>Mon - Fri: 9:00am - 7:00pm<br>
+                           Sat: 10:00am - 6:00pm<br>
+                           Sun: 11:00am - 4:00pm</p>
+                    </div>
+                </div>
+
+                <!-- Simulated map placeholder with styled box -->
+                <div class="map-placeholder">
+                    <!-- Map grid lines SVG to simulate a map -->
+                    <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" class="map-svg">
+                        <rect width="400" height="200" fill="#e8e0d0"/>
+                        <!-- Horizontal road lines -->
+                        <line x1="0" y1="60" x2="400" y2="60" stroke="#ccc" stroke-width="8"/>
+                        <line x1="0" y1="120" x2="400" y2="120" stroke="#ccc" stroke-width="8"/>
+                        <!-- Vertical road lines -->
+                        <line x1="100" y1="0" x2="100" y2="200" stroke="#ccc" stroke-width="8"/>
+                        <line x1="250" y1="0" x2="250" y2="200" stroke="#ccc" stroke-width="8"/>
+                        <!-- Store location marker -->
+                        <circle cx="200" cy="100" r="12" fill="#c9a84c"/>
+                        <circle cx="200" cy="100" r="5" fill="#fff"/>
+                        <!-- Map label -->
+                        <text x="200" y="140" text-anchor="middle" font-size="12" fill="#555" font-family="serif">Eastwood Jewellers</text>
+                    </svg>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     FOOTER - Site-wide footer
+================================================ -->
+<footer class="site-footer">
+    <div class="container">
+        <!-- Four column footer grid -->
+        <div class="footer-grid">
+
+            <!-- Column 1: Brand and description -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <!-- Footer SVG diamond logo icon -->
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="footer-logo-icon">
+                        <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" stroke="#c9a84c" stroke-width="2" fill="none"/>
+                    </svg>
+                    <span>Eastwood Jewellers</span>
+                </div>
+                <!-- Short brand description -->
+                <p class="footer-desc">Crafting timeless pieces since 1987. Every jewel tells a story.</p>
+                <!-- Social media icon links -->
+                <div class="social-links">
+                    <!-- Instagram icon SVG -->
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <!-- Facebook icon SVG -->
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                        </svg>
+                    </a>
+                    <!-- Pinterest icon SVG -->
+                    <a href="#" aria-label="Pinterest">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.48-.25 1.04.52 1.88 1.54 1.88 1.85 0 3.27-1.95 3.27-4.76 0-2.49-1.79-4.23-4.34-4.23-2.96 0-4.69 2.22-4.69 4.51 0 .89.34 1.85.77 2.37.08.1.09.19.07.29-.08.32-.25 1.04-.29 1.18-.05.19-.16.23-.37.14-1.39-.65-2.26-2.68-2.26-4.32 0-3.51 2.55-6.74 7.36-6.74 3.86 0 6.86 2.75 6.86 6.42 0 3.83-2.41 6.9-5.76 6.9-1.13 0-2.19-.59-2.55-1.28l-.69 2.59c-.25.97-.93 2.18-1.39 2.92.05.01.09.03.14.04C12.14 22 12.07 22 12 22c-5.52 0-10-4.48-10-10S6.48 2 12 2z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#collections">Collections</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Services list -->
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Custom Design</a></li>
+                    <li><a href="#">Jewellery Repair</a></li>
+                    <li><a href="#">Ring Sizing</a></li>
+                    <li><a href="#">Engraving</a></li>
+                    <li><a href="#">Appraisals</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Newsletter signup -->
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for exclusive offers and new arrivals.</p>
+                <!-- Newsletter subscription form -->
+                <form id="newsletter-form" class="newsletter-form-wrap" novalidate>
+                    <!-- Email input for newsletter -->
+                    <input type="email" id="newsletter-email" placeholder="Your email address">
+                    <!-- Subscribe submit button -->
+                    <button type="submit" class="btn btn-gold">Subscribe</button>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- Footer bottom bar with copyright -->
+        <div class="footer-bottom">
+            <p>&copy; 2024 Eastwood Jewellers. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Link to main JavaScript file -->
+<script src="js/main.js"></script>
+
+</body>
+</html>

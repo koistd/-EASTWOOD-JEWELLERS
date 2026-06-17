@@ -1,0 +1,1589 @@
+/* ================================================
+   style.css - Eastwood Jewellers
+   Main stylesheet for the entire website
+   CSS file handling all visual design and layout
+================================================ */
+
+/* -----------------------------------------------
+   CSS CUSTOM PROPERTIES (VARIABLES)
+   Defines reusable color, font and spacing tokens
+----------------------------------------------- */
+:root {
+    --gold: #c9a84c;           /* Primary gold brand color */
+    --gold-light: #e2c97e;     /* Lighter gold for hover states */
+    --gold-dark: #a07830;      /* Darker gold for accents */
+    --black: #0d0d0d;          /* Deep black background */
+    --dark: #1a1a1a;           /* Dark section background */
+    --dark-2: #222222;         /* Slightly lighter dark */
+    --white: #ffffff;          /* Pure white text/backgrounds */
+    --off-white: #f9f5ef;      /* Warm off-white background */
+    --light-bg: #f3ede3;       /* Light warm section background */
+    --text: #2c2c2c;           /* Main body text color */
+    --text-light: #777777;     /* Secondary lighter text color */
+    --border: #e0d5c5;         /* Subtle border color */
+    --font-serif: 'Georgia', 'Times New Roman', serif;   /* Serif font for headings */
+    --font-sans: 'Segoe UI', 'Helvetica Neue', sans-serif; /* Sans-serif for body */
+    --transition: 0.3s ease;   /* Default transition timing */
+    --shadow: 0 4px 20px rgba(0,0,0,0.12); /* Default box shadow */
+    --radius: 2px;             /* Subtle border radius for cards */
+}
+
+/* -----------------------------------------------
+   CSS RESET & BASE STYLES
+   Normalizes default browser styles
+----------------------------------------------- */
+
+/* Apply box-sizing to all elements for predictable sizing */
+*, *::before, *::after {
+    box-sizing: border-box; /* Include padding/border in element width */
+    margin: 0;              /* Remove default margins */
+    padding: 0;             /* Remove default padding */
+}
+
+/* Base HTML and body styles */
+html {
+    scroll-behavior: smooth; /* Smooth scrolling for anchor links */
+    font-size: 16px;         /* Base font size for rem calculations */
+}
+
+/* Body default styles */
+body {
+    font-family: var(--font-sans);    /* Default sans-serif font */
+    color: var(--text);               /* Default text color */
+    background-color: var(--white);   /* White page background */
+    line-height: 1.7;                 /* Comfortable reading line height */
+    overflow-x: hidden;               /* Prevent horizontal scroll */
+}
+
+/* Default image styles - prevents overflow */
+img {
+    max-width: 100%;   /* Responsive images */
+    display: block;    /* Remove inline spacing below images */
+}
+
+/* Remove default list styling */
+ul {
+    list-style: none; /* No bullet points */
+}
+
+/* Remove default anchor styling */
+a {
+    text-decoration: none;    /* No underline by default */
+    color: inherit;           /* Inherit text color from parent */
+    transition: color var(--transition); /* Smooth color transitions */
+}
+
+/* -----------------------------------------------
+   UTILITY CLASSES
+   Reusable helper classes used throughout pages
+----------------------------------------------- */
+
+/* Centered container with max width */
+.container {
+    max-width: 1200px;  /* Maximum page width */
+    margin: 0 auto;     /* Center horizontally */
+    padding: 0 2rem;    /* Horizontal padding on sides */
+}
+
+/* Standard section padding utility */
+.section-pad {
+    padding: 5rem 2rem; /* Generous vertical section spacing */
+}
+
+/* Light warm background utility */
+.bg-light {
+    background-color: var(--light-bg); /* Light beige background */
+}
+
+/* Dark background utility */
+.bg-dark {
+    background-color: var(--dark); /* Dark section background */
+}
+
+/* Center text utility */
+.text-center {
+    text-align: center; /* Center align text */
+}
+
+/* -----------------------------------------------
+   TYPOGRAPHY
+   Heading and text styles used site-wide
+----------------------------------------------- */
+
+/* Main section title style */
+.section-title {
+    font-family: var(--font-serif);   /* Serif font for elegance */
+    font-size: 2.2rem;                /* Large heading size */
+    color: var(--text);               /* Dark text color */
+    font-weight: 400;                 /* Light weight for sophistication */
+    letter-spacing: 0.02em;          /* Slight letter spacing */
+    margin-bottom: 1rem;              /* Space below heading */
+    line-height: 1.3;                 /* Tight heading line height */
+}
+
+/* Section subtitle/description text */
+.section-sub {
+    font-size: 1.05rem;             /* Slightly larger than body */
+    color: var(--text-light);       /* Lighter grey text */
+    max-width: 600px;               /* Limit line length for readability */
+    margin: 0 auto 3rem;            /* Center and add bottom spacing */
+    line-height: 1.8;               /* Comfortable reading */
+}
+
+/* Small eyebrow label above headings */
+.eyebrow {
+    display: block;                 /* Block to force new line */
+    font-size: 0.8rem;              /* Small text size */
+    letter-spacing: 0.15em;        /* Wide letter spacing */
+    text-transform: uppercase;      /* All caps */
+    color: var(--gold);             /* Gold brand color */
+    margin-bottom: 0.75rem;        /* Space below eyebrow */
+    font-family: var(--font-sans);  /* Sans-serif font */
+}
+
+/* -----------------------------------------------
+   SCROLL REVEAL ANIMATION
+   Elements animate in when scrolled into view
+----------------------------------------------- */
+
+/* Initial hidden state for reveal elements */
+.reveal {
+    opacity: 0;                          /* Start invisible */
+    transform: translateY(24px);         /* Start slightly below position */
+    transition: opacity 0.6s ease, transform 0.6s ease; /* Smooth reveal */
+}
+
+/* Visible state added by JavaScript on scroll */
+.reveal.visible {
+    opacity: 1;           /* Fully visible */
+    transform: translateY(0); /* Back to original position */
+}
+
+/* -----------------------------------------------
+   BUTTONS
+   Reusable button styles used site-wide
+----------------------------------------------- */
+
+/* Base button styles shared by all button types */
+.btn {
+    display: inline-block;          /* Inline block for padding */
+    padding: 0.8rem 2rem;          /* Comfortable click area */
+    font-family: var(--font-sans);  /* Sans-serif font */
+    font-size: 0.9rem;              /* Slightly small text */
+    font-weight: 600;               /* Semi-bold weight */
+    letter-spacing: 0.08em;        /* Slight spacing */
+    text-transform: uppercase;      /* Uppercase text */
+    border: 2px solid transparent;  /* Transparent border base */
+    cursor: pointer;                /* Pointer cursor on hover */
+    transition: all var(--transition); /* Smooth all transitions */
+    border-radius: var(--radius);   /* Subtle border radius */
+}
+
+/* Primary filled gold button */
+.btn-primary {
+    background-color: var(--gold);  /* Gold background */
+    color: var(--black);            /* Dark text on gold */
+    border-color: var(--gold);      /* Gold border */
+}
+
+/* Primary button hover state */
+.btn-primary:hover {
+    background-color: var(--gold-light); /* Lighter gold on hover */
+    border-color: var(--gold-light);     /* Match border to background */
+    transform: translateY(-2px);         /* Subtle lift effect */
+}
+
+/* Outline/ghost button with gold border */
+.btn-outline {
+    background-color: transparent;  /* No fill */
+    color: var(--white);            /* White text */
+    border-color: var(--white);     /* White border */
+}
+
+/* Outline button hover - fills with white */
+.btn-outline:hover {
+    background-color: var(--white); /* White fill on hover */
+    color: var(--black);            /* Dark text on white */
+    transform: translateY(-2px);    /* Subtle lift */
+}
+
+/* Gold outline button variant */
+.btn-gold {
+    background-color: var(--gold); /* Gold background */
+    color: var(--black);           /* Dark text */
+    border-color: var(--gold);     /* Gold border */
+    padding: 0.7rem 1.4rem;        /* Slightly smaller padding */
+    font-size: 0.8rem;             /* Smaller font size */
+}
+
+/* Gold button hover state */
+.btn-gold:hover {
+    background-color: var(--gold-light); /* Lighter on hover */
+    border-color: var(--gold-light);     /* Match border */
+}
+
+/* Full width button utility */
+.btn.full-width {
+    width: 100%;        /* Span full container width */
+    text-align: center; /* Center the text */
+}
+
+/* -----------------------------------------------
+   SITE HEADER
+   Sticky top navigation bar
+----------------------------------------------- */
+
+/* Header base styles */
+.site-header {
+    position: fixed;                       /* Fixed to top of viewport */
+    top: 0;                                /* Align to top */
+    left: 0;                               /* Align to left */
+    width: 100%;                           /* Full width */
+    z-index: 1000;                         /* Above all page content */
+    display: flex;                         /* Horizontal flex layout */
+    align-items: center;                   /* Vertically center items */
+    justify-content: space-between;        /* Space between logo and nav */
+    padding: 0 3rem;                       /* Horizontal padding */
+    height: 70px;                          /* Fixed header height */
+    background-color: rgba(13,13,13,0.95); /* Semi-transparent dark bg */
+    backdrop-filter: blur(8px);            /* Blur content behind header */
+    border-bottom: 1px solid rgba(201,168,76,0.2); /* Subtle gold border */
+    transition: all var(--transition);     /* Smooth transition on scroll */
+}
+
+/* Header style when page is scrolled - applied by JavaScript */
+.site-header.scrolled {
+    background-color: rgba(13,13,13,0.98); /* More opaque when scrolled */
+    box-shadow: 0 2px 20px rgba(0,0,0,0.4); /* Shadow on scroll */
+}
+
+/* -----------------------------------------------
+   LOGO
+   Brand logo with SVG icon and text
+----------------------------------------------- */
+
+/* Logo wrapper flex container */
+.logo {
+    display: flex;        /* Horizontal flex */
+    align-items: center;  /* Vertically center icon and text */
+    gap: 0.6rem;          /* Space between icon and text */
+}
+
+/* SVG logo icon dimensions */
+.logo-icon {
+    width: 36px;  /* Icon width */
+    height: 36px; /* Icon height */
+}
+
+/* Logo text link styles */
+.logo-text {
+    font-family: var(--font-serif); /* Serif font for brand name */
+    font-size: 1.5rem;              /* Logo text size */
+    color: var(--white);            /* White text */
+    letter-spacing: 0.05em;        /* Slight letter spacing */
+    font-weight: 400;               /* Normal weight */
+}
+
+/* Gold accent on logo text hover */
+.logo-text:hover {
+    color: var(--gold); /* Gold color on hover */
+}
+
+/* -----------------------------------------------
+   NAVIGATION MENU
+   Desktop horizontal nav links
+----------------------------------------------- */
+
+/* Nav list horizontal layout */
+.nav-menu {
+    display: flex;    /* Horizontal flex */
+    align-items: center; /* Vertically center */
+    gap: 0.5rem;      /* Space between items */
+}
+
+/* Individual nav link styles */
+.nav-menu a {
+    color: rgba(255,255,255,0.8);  /* Slightly transparent white */
+    font-size: 0.85rem;             /* Small nav text */
+    font-weight: 500;               /* Medium weight */
+    letter-spacing: 0.1em;         /* Wide letter spacing */
+    text-transform: uppercase;      /* All caps */
+    padding: 0.5rem 1rem;           /* Click area padding */
+    position: relative;             /* For underline pseudo-element */
+    transition: color var(--transition); /* Smooth color change */
+}
+
+/* Animated underline on nav links */
+.nav-menu a::after {
+    content: '';                        /* Empty pseudo-element */
+    position: absolute;                 /* Position under text */
+    bottom: 0;                          /* At bottom of link */
+    left: 50%;                          /* Start from center */
+    width: 0;                           /* Start with no width */
+    height: 1px;                        /* Thin underline */
+    background-color: var(--gold);      /* Gold underline color */
+    transition: all var(--transition);  /* Animate width change */
+    transform: translateX(-50%);        /* Center the underline */
+}
+
+/* Expand underline on hover */
+.nav-menu a:hover::after,
+.nav-menu a.active::after {
+    width: 60%; /* Grow underline to 60% width */
+}
+
+/* Highlighted color for active and hovered nav links */
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: var(--gold); /* Gold text color */
+}
+
+/* -----------------------------------------------
+   HAMBURGER BUTTON
+   Mobile menu toggle button (hidden on desktop)
+----------------------------------------------- */
+
+/* Hide hamburger on desktop */
+.hamburger {
+    display: none;           /* Hidden by default */
+    flex-direction: column;  /* Stack the bar spans */
+    gap: 5px;                /* Space between bars */
+    background: none;        /* No background */
+    border: none;            /* No border */
+    cursor: pointer;         /* Pointer cursor */
+    padding: 4px;            /* Small padding */
+}
+
+/* Individual hamburger bar lines */
+.hamburger span {
+    display: block;                          /* Block element */
+    width: 24px;                             /* Bar width */
+    height: 2px;                             /* Bar height */
+    background-color: var(--white);          /* White bars */
+    transition: all var(--transition);       /* Animate transform */
+    transform-origin: center;               /* Rotate from center */
+}
+
+/* Rotate top bar to form X when active */
+.hamburger.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg); /* Rotate down */
+}
+
+/* Hide middle bar when active */
+.hamburger.active span:nth-child(2) {
+    opacity: 0; /* Fade out middle bar */
+}
+
+/* Rotate bottom bar to form X when active */
+.hamburger.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg); /* Rotate up */
+}
+
+/* -----------------------------------------------
+   HERO SECTION
+   Full-screen hero with slideshow background
+----------------------------------------------- */
+
+/* Hero section base styles */
+.hero {
+    position: relative;  /* Positioning context for children */
+    height: 100vh;       /* Full viewport height */
+    min-height: 600px;   /* Minimum height fallback */
+    overflow: hidden;    /* Hide overflow content */
+    display: flex;       /* Flex to center content */
+    align-items: center; /* Vertically center content */
+    justify-content: center; /* Horizontally center content */
+}
+
+/* Individual hero slide - stacked background layers */
+.hero-slide {
+    position: absolute;          /* Layer on top of each other */
+    inset: 0;                    /* Fill entire hero container */
+    opacity: 0;                  /* Hidden by default */
+    transition: opacity 1.2s ease; /* Slow crossfade transition */
+}
+
+/* Active slide is visible - toggled by JavaScript */
+.hero-slide.active {
+    opacity: 1; /* Show the active slide */
+}
+
+/* Slide 1 - Deep dark jewellery background */
+.hero-slide-1 {
+    background: linear-gradient(135deg, #0d0a06 0%, #1a1208 40%, #0d0d0d 100%); /* Dark gradient */
+}
+
+/* Decorative SVG pattern on slide 1 */
+.hero-slide-1::after {
+    content: '';                        /* Pseudo element */
+    position: absolute;                 /* Positioned within slide */
+    inset: 0;                           /* Fill slide */
+    background-image:
+        radial-gradient(circle at 20% 50%, rgba(201,168,76,0.08) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(201,168,76,0.06) 0%, transparent 40%);
+    /* Subtle gold glow radial gradients */
+}
+
+/* Slide 2 - Dark navy tone */
+.hero-slide-2 {
+    background: linear-gradient(135deg, #080d18 0%, #0f1a2e 50%, #0d0d0d 100%); /* Navy gradient */
+}
+
+/* Slide 2 decorative glow overlay */
+.hero-slide-2::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle at 70% 60%, rgba(201,168,76,0.07) 0%, transparent 50%);
+}
+
+/* Slide 3 - Deep forest dark tone */
+.hero-slide-3 {
+    background: linear-gradient(135deg, #060d08 0%, #0f1a10 50%, #0d0d0d 100%); /* Green-dark gradient */
+}
+
+/* Hero dark overlay for text contrast */
+.hero-overlay {
+    position: absolute;   /* Layer over slides */
+    inset: 0;             /* Fill hero area */
+    background: rgba(0,0,0,0.45); /* Semi-transparent black overlay */
+    z-index: 1;           /* Above slides */
+}
+
+/* Hero SVG decorative illustration positioned right side */
+.hero-art {
+    position: absolute;    /* Absolute positioning */
+    right: 5%;             /* From right edge */
+    top: 50%;              /* Vertically centered */
+    transform: translateY(-50%); /* Offset by half height */
+    width: 420px;          /* Illustration width */
+    opacity: 0.18;         /* Very subtle visibility */
+    z-index: 2;            /* Above overlay */
+}
+
+/* Hero text content centered */
+.hero-content {
+    position: relative;  /* Above overlay */
+    z-index: 3;          /* Stack above art and overlay */
+    text-align: center;  /* Center all text */
+    color: var(--white); /* White text */
+    padding: 2rem;       /* Padding around content */
+    max-width: 750px;    /* Limit content width */
+}
+
+/* Hero small label above main heading */
+.hero-label {
+    display: inline-block;         /* Inline block */
+    font-size: 0.75rem;            /* Very small text */
+    letter-spacing: 0.3em;        /* Wide spaced letters */
+    text-transform: uppercase;     /* All caps */
+    color: var(--gold);            /* Gold color */
+    border: 1px solid rgba(201,168,76,0.4); /* Subtle gold border */
+    padding: 0.4rem 1.2rem;        /* Padding inside label */
+    margin-bottom: 1.5rem;         /* Space below label */
+}
+
+/* Hero main heading */
+.hero-content h1 {
+    font-family: var(--font-serif); /* Serif heading font */
+    font-size: 3.8rem;              /* Large display size */
+    font-weight: 400;               /* Light weight */
+    line-height: 1.2;               /* Tight line height */
+    margin-bottom: 1.2rem;          /* Space below heading */
+    color: var(--white);            /* White text */
+    text-shadow: 0 2px 20px rgba(0,0,0,0.5); /* Subtle text shadow */
+}
+
+/* Gold highlighted word inside hero heading */
+.hero-content h1 span {
+    color: var(--gold); /* Gold color for emphasis word */
+}
+
+/* Hero description paragraph */
+.hero-content p {
+    font-size: 1.1rem;            /* Slightly larger body */
+    color: rgba(255,255,255,0.8); /* Slightly transparent white */
+    margin-bottom: 2.5rem;         /* Space before buttons */
+    max-width: 500px;              /* Limit line length */
+    margin-left: auto;             /* Center paragraph */
+    margin-right: auto;            /* Center paragraph */
+}
+
+/* Hero buttons row */
+.hero-buttons {
+    display: flex;        /* Horizontal flex */
+    gap: 1rem;            /* Space between buttons */
+    justify-content: center; /* Center buttons */
+    flex-wrap: wrap;      /* Wrap on small screens */
+}
+
+/* Scroll indicator arrow at bottom of hero */
+.hero-scroll {
+    position: absolute;  /* Positioned at bottom */
+    bottom: 2rem;        /* From bottom edge */
+    left: 50%;           /* Horizontally centered */
+    transform: translateX(-50%); /* Offset by half width */
+    z-index: 3;          /* Above all layers */
+    display: flex;        /* Flex column */
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;     /* Pointer cursor */
+}
+
+/* Scroll text label */
+.hero-scroll span {
+    font-size: 0.7rem;         /* Very small text */
+    letter-spacing: 0.2em;    /* Wide spacing */
+    text-transform: uppercase; /* All caps */
+    color: rgba(255,255,255,0.5); /* Subtle white */
+}
+
+/* Animated scroll arrow */
+.scroll-arrow {
+    width: 20px;          /* Arrow width */
+    height: 20px;         /* Arrow height */
+    border-right: 2px solid var(--gold); /* Right side of V */
+    border-bottom: 2px solid var(--gold); /* Bottom side of V */
+    transform: rotate(45deg); /* Rotate to point down */
+    animation: bounce 1.5s infinite; /* Bouncing animation */
+}
+
+/* Bouncing keyframe animation for scroll arrow */
+@keyframes bounce {
+    0%, 100% { transform: rotate(45deg) translateY(0); }    /* Start position */
+    50% { transform: rotate(45deg) translateY(5px); }       /* Bounce down */
+}
+
+/* -----------------------------------------------
+   PAGE BANNER
+   Inner page top banner with stacked image layers
+----------------------------------------------- */
+
+/* Banner section wrapper */
+.page-banner {
+    position: relative;       /* Positioning context */
+    height: 320px;            /* Fixed banner height */
+    display: flex;            /* Flex to center content */
+    align-items: center;      /* Vertically center */
+    justify-content: center;  /* Horizontally center */
+    overflow: hidden;         /* Hide overflow */
+    margin-top: 70px;         /* Push below fixed header */
+}
+
+/* Stack container holding layered background divs */
+.banner-stack {
+    position: absolute; /* Fill entire banner */
+    inset: 0;           /* All sides zero */
+}
+
+/* Each banner layer creates a stacked depth effect */
+.banner-layer {
+    position: absolute; /* Layered on top of each other */
+    inset: 0;           /* Fill container */
+}
+
+/* Back layer - darkest base gradient */
+.layer1 {
+    background: linear-gradient(135deg, #0d0a06 0%, #1a1208 100%); /* Dark warm tone */
+}
+
+/* Middle layer - diagonal gold glow overlay */
+.layer2 {
+    background: radial-gradient(ellipse at 30% 50%, rgba(201,168,76,0.12) 0%, transparent 60%); /* Soft gold glow */
+    mix-blend-mode: screen; /* Screen blend creates light overlay */
+}
+
+/* Front layer - secondary glow from opposite side */
+.layer3 {
+    background: radial-gradient(ellipse at 80% 30%, rgba(201,168,76,0.08) 0%, transparent 50%); /* Right side glow */
+    mix-blend-mode: screen; /* Screen blend */
+}
+
+/* Semi-transparent overlay for text contrast */
+.banner-overlay {
+    position: absolute; /* Sits above layers */
+    inset: 0;           /* Full coverage */
+    background: rgba(0,0,0,0.5); /* Dark overlay */
+    z-index: 1;         /* Above layers */
+}
+
+/* Banner text content */
+.banner-content {
+    position: relative; /* Above overlay */
+    z-index: 2;         /* Stack above overlay */
+    text-align: center; /* Center text */
+    color: var(--white); /* White text */
+}
+
+/* Banner page heading */
+.banner-content h1 {
+    font-family: var(--font-serif); /* Serif heading */
+    font-size: 2.8rem;              /* Large display size */
+    font-weight: 400;               /* Light weight */
+    letter-spacing: 0.04em;        /* Slight spacing */
+    margin-bottom: 0.75rem;        /* Space below heading */
+}
+
+/* Breadcrumb navigation text */
+.breadcrumb {
+    font-size: 0.85rem;              /* Small text */
+    color: rgba(255,255,255,0.6);   /* Subtle white */
+    letter-spacing: 0.05em;         /* Slight spacing */
+}
+
+/* Breadcrumb link color */
+.breadcrumb a {
+    color: var(--gold);             /* Gold link color */
+}
+
+/* -----------------------------------------------
+   FEATURES ROW
+   Three feature highlights below hero on homepage
+----------------------------------------------- */
+
+/* Features section background */
+.features-section {
+    background-color: var(--dark);        /* Dark background */
+    border-top: 1px solid rgba(201,168,76,0.15); /* Top gold border */
+    border-bottom: 1px solid rgba(201,168,76,0.15); /* Bottom gold border */
+    padding: 3rem 2rem;                   /* Section padding */
+}
+
+/* Horizontal row of feature items */
+.features-row {
+    display: flex;           /* Horizontal flex */
+    justify-content: center; /* Center items */
+    gap: 3rem;               /* Space between items */
+    flex-wrap: wrap;         /* Wrap on small screens */
+    max-width: 1000px;       /* Max width */
+    margin: 0 auto;          /* Center horizontally */
+}
+
+/* Individual feature item */
+.feature-item {
+    display: flex;       /* Horizontal flex */
+    align-items: center; /* Vertically center icon and text */
+    gap: 1rem;           /* Space between icon and text */
+    color: var(--white); /* White text */
+}
+
+/* Feature SVG icon wrapper */
+.feature-icon {
+    width: 44px;           /* Icon container width */
+    height: 44px;          /* Icon container height */
+    flex-shrink: 0;        /* Don't shrink icon */
+    color: var(--gold);    /* Gold icon color */
+}
+
+/* Feature icon SVG size */
+.feature-icon svg {
+    width: 100%;  /* Fill container */
+    height: 100%; /* Fill container */
+}
+
+/* Feature item heading */
+.feature-item h4 {
+    font-size: 0.9rem;          /* Small heading */
+    letter-spacing: 0.08em;    /* Wide spacing */
+    text-transform: uppercase;  /* All caps */
+    color: var(--gold);         /* Gold color */
+    margin-bottom: 0.2rem;      /* Tight spacing below */
+}
+
+/* Feature item description */
+.feature-item p {
+    font-size: 0.85rem;              /* Small text */
+    color: rgba(255,255,255,0.6);   /* Subtle white */
+    margin: 0;                       /* No margin */
+}
+
+/* -----------------------------------------------
+   COLLECTIONS SECTION
+   Product collection cards grid
+----------------------------------------------- */
+
+/* Collections section wrapper with top padding */
+.collections-section {
+    padding-top: 5rem;    /* Top padding */
+    padding-bottom: 5rem; /* Bottom padding */
+}
+
+/* Decorative gold divider line below section title */
+.title-divider {
+    width: 60px;                     /* Short line width */
+    height: 2px;                     /* Thin line */
+    background-color: var(--gold);   /* Gold color */
+    margin: 1rem auto 3rem;          /* Centered with spacing */
+}
+
+/* Collections grid layout */
+.collection-grid {
+    display: grid;                           /* CSS grid */
+    grid-template-columns: repeat(3, 1fr);  /* Three equal columns */
+    gap: 2rem;                               /* Gap between cards */
+}
+
+/* Individual collection card */
+.collection-card {
+    background-color: var(--white);     /* White card background */
+    border: 1px solid var(--border);    /* Subtle border */
+    border-radius: var(--radius);       /* Small radius */
+    overflow: hidden;                   /* Clip image corners */
+    transition: transform var(--transition), box-shadow var(--transition); /* Hover animation */
+}
+
+/* Card lift effect on hover */
+.collection-card:hover {
+    transform: translateY(-6px);          /* Lift card up */
+    box-shadow: 0 12px 40px rgba(0,0,0,0.12); /* Add shadow */
+}
+
+/* Card image area with stacked layers */
+.card-img {
+    position: relative;  /* Positioning context */
+    overflow: hidden;    /* Clip overflow */
+    height: 260px;       /* Fixed image area height */
+}
+
+/* SVG illustration fills the card image area */
+.card-img svg {
+    width: 100%;    /* Full width */
+    height: 100%;   /* Full height */
+    display: block; /* Block display */
+}
+
+/* Gold overlay on card image on hover */
+.card-img::after {
+    content: '';                              /* Pseudo element */
+    position: absolute;                       /* Cover image */
+    inset: 0;                                 /* Full coverage */
+    background: rgba(201,168,76,0.08);        /* Subtle gold tint */
+    opacity: 0;                               /* Hidden by default */
+    transition: opacity var(--transition);    /* Smooth fade */
+}
+
+/* Show gold overlay on card hover */
+.collection-card:hover .card-img::after {
+    opacity: 1; /* Show on hover */
+}
+
+/* Card text content area */
+.card-body {
+    padding: 1.5rem; /* Inner padding */
+}
+
+/* Card category label */
+.card-category {
+    font-size: 0.72rem;           /* Very small text */
+    letter-spacing: 0.15em;      /* Wide spacing */
+    text-transform: uppercase;    /* All caps */
+    color: var(--gold);           /* Gold color */
+    margin-bottom: 0.4rem;       /* Space below */
+}
+
+/* Card product name heading */
+.card-body h3 {
+    font-family: var(--font-serif); /* Serif font */
+    font-size: 1.2rem;              /* Medium heading */
+    font-weight: 400;               /* Light weight */
+    color: var(--text);             /* Dark text */
+    margin-bottom: 0.5rem;          /* Space below */
+}
+
+/* Card description text */
+.card-body p {
+    font-size: 0.88rem;         /* Small text */
+    color: var(--text-light);   /* Light grey */
+    margin-bottom: 1rem;        /* Space before price */
+    line-height: 1.6;           /* Comfortable reading */
+}
+
+/* Card price and link row */
+.card-footer {
+    display: flex;            /* Horizontal flex */
+    justify-content: space-between; /* Price left, link right */
+    align-items: center;      /* Vertically center */
+}
+
+/* Product price styling */
+.card-price {
+    font-family: var(--font-serif); /* Serif font */
+    font-size: 1.1rem;              /* Medium size */
+    color: var(--gold-dark);        /* Dark gold color */
+    font-weight: 400;               /* Normal weight */
+}
+
+/* View details link */
+.card-link {
+    font-size: 0.78rem;            /* Small text */
+    letter-spacing: 0.1em;        /* Slight spacing */
+    text-transform: uppercase;     /* All caps */
+    color: var(--text);            /* Dark text */
+    border-bottom: 1px solid var(--text); /* Underline */
+    padding-bottom: 1px;           /* Space between text and line */
+    transition: color var(--transition), border-color var(--transition); /* Smooth hover */
+}
+
+/* Card link hover turns gold */
+.card-link:hover {
+    color: var(--gold);            /* Gold on hover */
+    border-color: var(--gold);     /* Gold underline on hover */
+}
+
+/* -----------------------------------------------
+   TESTIMONIALS SECTION
+   Customer quote cards
+----------------------------------------------- */
+
+/* Testimonials section background */
+.testimonials-section {
+    background-color: var(--off-white); /* Warm off-white */
+}
+
+/* Testimonials grid layout */
+.testimonials-grid {
+    display: grid;                           /* CSS grid */
+    grid-template-columns: repeat(3, 1fr);  /* Three columns */
+    gap: 2rem;                               /* Gap between cards */
+}
+
+/* Individual testimonial card */
+.testimonial-card {
+    background-color: var(--white);    /* White card */
+    padding: 2rem;                     /* Inner padding */
+    border: 1px solid var(--border);   /* Subtle border */
+    border-top: 3px solid var(--gold); /* Gold top accent border */
+    position: relative;                /* For quote mark */
+}
+
+/* Large decorative quote mark */
+.testimonial-card::before {
+    content: '\201C';               /* Left double quotation mark */
+    position: absolute;             /* Top left of card */
+    top: 1rem;                      /* From top */
+    left: 1.5rem;                   /* From left */
+    font-size: 4rem;                /* Very large */
+    font-family: var(--font-serif); /* Serif font */
+    color: var(--gold);             /* Gold color */
+    opacity: 0.3;                   /* Very subtle */
+    line-height: 1;                 /* Tight line height */
+}
+
+/* Star rating row */
+.stars {
+    display: flex;      /* Horizontal flex */
+    gap: 2px;           /* Space between stars */
+    margin-bottom: 1rem; /* Space below stars */
+}
+
+/* Individual star SVG icon */
+.stars svg {
+    width: 16px;           /* Star size */
+    height: 16px;          /* Star size */
+    fill: var(--gold);     /* Gold filled star */
+    color: var(--gold);    /* Gold color */
+}
+
+/* Testimonial quote text */
+.testimonial-card p {
+    font-size: 0.95rem;        /* Slightly small */
+    color: var(--text);        /* Dark text */
+    font-style: italic;        /* Italic for quotes */
+    line-height: 1.8;          /* Comfortable reading */
+    margin-bottom: 1.5rem;     /* Space before author */
+}
+
+/* Testimonial author name */
+.testimonial-author {
+    font-size: 0.85rem;            /* Small text */
+    font-weight: 600;              /* Bold */
+    color: var(--text);            /* Dark text */
+    letter-spacing: 0.05em;       /* Slight spacing */
+    text-transform: uppercase;     /* All caps */
+}
+
+/* -----------------------------------------------
+   ABOUT SECTION LAYOUT
+   Two column layout used on about page
+----------------------------------------------- */
+
+/* Two column about grid */
+.about-layout {
+    display: grid;                          /* CSS grid */
+    grid-template-columns: 1fr 1fr;        /* Two equal columns */
+    gap: 5rem;                              /* Large gap between columns */
+    align-items: center;                    /* Vertically center */
+}
+
+/* About text column spacing */
+.about-text p {
+    color: var(--text-light);  /* Light grey text */
+    margin-bottom: 1.2rem;     /* Space between paragraphs */
+    line-height: 1.8;          /* Comfortable reading */
+}
+
+/* Space above about CTA button */
+.about-text .btn {
+    margin-top: 1rem; /* Space above button */
+}
+
+/* Stacked image wrapper */
+.img-stack {
+    position: relative;  /* Positioning context */
+    height: 420px;       /* Stack height */
+}
+
+/* Back image layer - offset behind */
+.img-stack-back {
+    position: absolute;              /* Positioned */
+    top: 0;                          /* From top */
+    left: 0;                         /* From left */
+    width: 85%;                      /* Slightly narrower */
+    height: 85%;                     /* Slightly shorter */
+    border: 2px solid rgba(201,168,76,0.3); /* Gold border */
+    overflow: hidden;                /* Clip content */
+    border-radius: var(--radius);   /* Small radius */
+}
+
+/* Front image layer - offset in front */
+.img-stack-front {
+    position: absolute;              /* Positioned */
+    bottom: 0;                       /* From bottom */
+    right: 0;                        /* From right */
+    width: 75%;                      /* Smaller than back */
+    height: 75%;                     /* Smaller than back */
+    border: 3px solid var(--gold);  /* Solid gold border */
+    overflow: hidden;                /* Clip content */
+    box-shadow: var(--shadow);       /* Drop shadow */
+    border-radius: var(--radius);   /* Small radius */
+}
+
+/* SVG fills the image stack layers */
+.img-stack-back svg,
+.img-stack-front svg {
+    width: 100%;    /* Full width */
+    height: 100%;   /* Full height */
+    display: block; /* Block display */
+}
+
+/* -----------------------------------------------
+   VALUES GRID
+   Four value cards on about page
+----------------------------------------------- */
+
+/* Values four column grid */
+.values-grid {
+    display: grid;                           /* CSS grid */
+    grid-template-columns: repeat(4, 1fr);  /* Four equal columns */
+    gap: 2rem;                               /* Gap between cards */
+    margin-top: 3rem;                        /* Space above grid */
+}
+
+/* Individual value card */
+.value-card {
+    background-color: var(--white);   /* White background */
+    padding: 2rem 1.5rem;             /* Inner padding */
+    text-align: center;               /* Center content */
+    border: 1px solid var(--border);  /* Subtle border */
+    border-bottom: 3px solid var(--gold); /* Gold bottom accent */
+    transition: transform var(--transition); /* Hover animation */
+}
+
+/* Lift value card on hover */
+.value-card:hover {
+    transform: translateY(-4px); /* Slight lift */
+}
+
+/* Value icon wrapper circle */
+.value-icon {
+    width: 56px;                          /* Circle size */
+    height: 56px;                         /* Circle size */
+    background-color: rgba(201,168,76,0.1); /* Light gold bg */
+    border-radius: 50%;                   /* Full circle */
+    display: flex;                        /* Center icon */
+    align-items: center;                  /* Vertically center */
+    justify-content: center;              /* Horizontally center */
+    margin: 0 auto 1.2rem;               /* Center with bottom space */
+    color: var(--gold);                   /* Gold icon color */
+}
+
+/* Value icon SVG size */
+.value-icon svg {
+    width: 26px;  /* Icon size */
+    height: 26px; /* Icon size */
+}
+
+/* Value card heading */
+.value-card h3 {
+    font-family: var(--font-serif); /* Serif font */
+    font-size: 1.1rem;              /* Medium heading */
+    font-weight: 400;               /* Light weight */
+    margin-bottom: 0.75rem;        /* Space below */
+    color: var(--text);             /* Dark text */
+}
+
+/* Value card description */
+.value-card p {
+    font-size: 0.88rem;         /* Small text */
+    color: var(--text-light);   /* Light grey */
+    line-height: 1.7;           /* Comfortable reading */
+}
+
+/* -----------------------------------------------
+   TEAM GRID
+   Three team member cards on about page
+----------------------------------------------- */
+
+/* Team three column grid */
+.team-grid {
+    display: grid;                           /* CSS grid */
+    grid-template-columns: repeat(3, 1fr);  /* Three equal columns */
+    gap: 2rem;                               /* Gap between cards */
+    margin-top: 3rem;                        /* Space above grid */
+}
+
+/* Individual team card */
+.team-card {
+    text-align: center;               /* Center content */
+    padding: 2.5rem 1.5rem;          /* Inner padding */
+    background-color: var(--white);   /* White background */
+    border: 1px solid var(--border);  /* Subtle border */
+    transition: transform var(--transition); /* Hover animation */
+}
+
+/* Lift team card on hover */
+.team-card:hover {
+    transform: translateY(-4px); /* Slight lift */
+}
+
+/* Team member avatar circle */
+.team-avatar {
+    width: 110px;      /* Avatar size */
+    height: 110px;     /* Avatar size */
+    border-radius: 50%; /* Full circle */
+    overflow: hidden;   /* Clip SVG to circle */
+    margin: 0 auto 1.2rem; /* Center with bottom space */
+    border: 3px solid rgba(201,168,76,0.4); /* Gold border */
+}
+
+/* Avatar SVG fills circle */
+.team-avatar svg {
+    width: 100%;    /* Full size */
+    height: 100%;   /* Full size */
+}
+
+/* Team member name heading */
+.team-card h4 {
+    font-family: var(--font-serif); /* Serif font */
+    font-size: 1.1rem;              /* Medium heading */
+    font-weight: 400;               /* Light weight */
+    margin-bottom: 0.3rem;          /* Tight spacing */
+    color: var(--text);             /* Dark text */
+}
+
+/* Team member job title */
+.team-role {
+    display: block;              /* Block for new line */
+    font-size: 0.78rem;          /* Small text */
+    letter-spacing: 0.1em;      /* Wide spacing */
+    text-transform: uppercase;   /* All caps */
+    color: var(--gold);          /* Gold color */
+    margin-bottom: 0.75rem;     /* Space below role */
+}
+
+/* Team member description */
+.team-card p {
+    font-size: 0.88rem;        /* Small text */
+    color: var(--text-light);  /* Light grey */
+    line-height: 1.6;          /* Comfortable reading */
+}
+
+/* -----------------------------------------------
+   STATS SECTION
+   Key numbers displayed in a row
+----------------------------------------------- */
+
+/* Stats horizontal row */
+.stats-row {
+    display: flex;           /* Horizontal flex */
+    justify-content: center; /* Center items */
+    gap: 4rem;               /* Large gap between stats */
+    flex-wrap: wrap;         /* Wrap on small screens */
+}
+
+/* Individual stat item */
+.stat-item {
+    text-align: center; /* Center number and label */
+}
+
+/* Large stat number */
+.stat-number {
+    display: block;                  /* Block for new line */
+    font-family: var(--font-serif);  /* Serif font */
+    font-size: 3rem;                 /* Very large number */
+    color: var(--gold);              /* Gold color */
+    font-weight: 400;                /* Light weight */
+    line-height: 1;                  /* Tight line height */
+    margin-bottom: 0.4rem;           /* Space below number */
+}
+
+/* Stat description label */
+.stat-label {
+    display: block;                        /* Block for new line */
+    font-size: 0.8rem;                     /* Small text */
+    letter-spacing: 0.12em;               /* Wide spacing */
+    text-transform: uppercase;             /* All caps */
+    color: rgba(255,255,255,0.55);        /* Subtle white */
+}
+
+/* -----------------------------------------------
+   CONTACT SECTION
+   Contact form and info layout on contact page
+----------------------------------------------- */
+
+/* Two column contact layout: form left, info right */
+.contact-layout {
+    display: grid;                        /* CSS grid */
+    grid-template-columns: 1.2fr 1fr;    /* Form slightly wider */
+    gap: 4rem;                            /* Gap between columns */
+    margin-top: 3rem;                     /* Space above layout */
+    align-items: start;                   /* Align to top */
+}
+
+/* Contact form wrapper heading */
+.contact-form-wrap h3,
+.contact-info-wrap h3 {
+    font-family: var(--font-serif); /* Serif font */
+    font-size: 1.4rem;              /* Medium heading */
+    font-weight: 400;               /* Light weight */
+    color: var(--text);             /* Dark text */
+    margin-bottom: 1.5rem;          /* Space below heading */
+    padding-bottom: 0.75rem;        /* Space before border */
+    border-bottom: 1px solid var(--border); /* Divider line */
+}
+
+/* -----------------------------------------------
+   FORMS
+   Shared styles for all forms on the site
+----------------------------------------------- */
+
+/* Form field group wrapper */
+.form-group {
+    margin-bottom: 1.2rem; /* Space between fields */
+}
+
+/* Form field label */
+.form-group label {
+    display: block;              /* Block for new line */
+    font-size: 0.82rem;          /* Small label text */
+    font-weight: 600;            /* Semi-bold */
+    letter-spacing: 0.06em;     /* Slight spacing */
+    text-transform: uppercase;   /* All caps */
+    color: var(--text);          /* Dark text */
+    margin-bottom: 0.4rem;       /* Space below label */
+}
+
+/* Required field asterisk indicator */
+.required {
+    color: var(--gold); /* Gold asterisk */
+}
+
+/* Input, select, and textarea shared styles */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;                          /* Full width */
+    padding: 0.8rem 1rem;                 /* Inner padding */
+    font-family: var(--font-sans);        /* Sans-serif font */
+    font-size: 0.92rem;                   /* Body text size */
+    color: var(--text);                   /* Dark text */
+    background-color: var(--off-white);   /* Warm off-white bg */
+    border: 1px solid var(--border);      /* Subtle border */
+    border-radius: var(--radius);         /* Small radius */
+    outline: none;                        /* Remove default outline */
+    transition: border-color var(--transition); /* Smooth focus border */
+    appearance: none;                     /* Remove default select arrow */
+}
+
+/* Input focus state - gold border highlight */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--gold);                       /* Gold border on focus */
+    box-shadow: 0 0 0 3px rgba(201,168,76,0.12);    /* Soft gold glow */
+}
+
+/* Textarea specific - no horizontal resize */
+.form-group textarea {
+    resize: vertical;   /* Allow only vertical resize */
+    min-height: 130px;  /* Minimum textarea height */
+}
+
+/* Form success message style */
+.form-message.success,
+.newsletter-message.success {
+    background-color: rgba(34,139,34,0.1);  /* Soft green background */
+    color: #2d6a2d;                          /* Dark green text */
+    border: 1px solid rgba(34,139,34,0.3);  /* Green border */
+    padding: 0.8rem 1rem;                    /* Inner padding */
+    font-size: 0.88rem;                      /* Small text */
+    margin-top: 1rem;                        /* Space above message */
+    border-radius: var(--radius);            /* Small radius */
+}
+
+/* Form error message style */
+.form-message.error,
+.newsletter-message.error {
+    background-color: rgba(180,30,30,0.1);  /* Soft red background */
+    color: #8b1a1a;                          /* Dark red text */
+    border: 1px solid rgba(180,30,30,0.3);  /* Red border */
+    padding: 0.8rem 1rem;                    /* Inner padding */
+    font-size: 0.88rem;                      /* Small text */
+    margin-top: 1rem;                        /* Space above message */
+    border-radius: var(--radius);            /* Small radius */
+}
+
+/* -----------------------------------------------
+   CONTACT INFO ITEMS
+   Address, phone, email, hours on contact page
+----------------------------------------------- */
+
+/* Individual contact info row with icon */
+.contact-item {
+    display: flex;       /* Horizontal flex */
+    gap: 1rem;           /* Space between icon and text */
+    align-items: flex-start; /* Align to top */
+    margin-bottom: 1.5rem;   /* Space between items */
+}
+
+/* Contact item SVG icon */
+.contact-item svg {
+    width: 22px;           /* Icon width */
+    height: 22px;          /* Icon height */
+    flex-shrink: 0;        /* Don't shrink icon */
+    color: var(--gold);    /* Gold icon color */
+    margin-top: 2px;       /* Slight top offset for alignment */
+}
+
+/* Contact item strong label */
+.contact-item strong {
+    display: block;       /* Block for new line */
+    font-size: 0.82rem;   /* Small label */
+    letter-spacing: 0.08em; /* Slight spacing */
+    text-transform: uppercase; /* All caps */
+    color: var(--text);   /* Dark text */
+    margin-bottom: 0.2rem; /* Tight spacing below */
+}
+
+/* Contact item description text */
+.contact-item p {
+    font-size: 0.9rem;         /* Small text */
+    color: var(--text-light);  /* Light grey */
+    line-height: 1.6;          /* Comfortable reading */
+    margin: 0;                 /* No margin */
+}
+
+/* -----------------------------------------------
+   MAP PLACEHOLDER
+   Simulated map using SVG illustration
+----------------------------------------------- */
+
+/* Map container wrapper */
+.map-placeholder {
+    margin-top: 1.5rem;              /* Space above map */
+    border: 1px solid var(--border); /* Subtle border */
+    border-radius: var(--radius);    /* Small radius */
+    overflow: hidden;                /* Clip SVG corners */
+}
+
+/* Map SVG fills container */
+.map-svg {
+    width: 100%;    /* Full width */
+    display: block; /* Block display */
+}
+
+/* -----------------------------------------------
+   SIDEBAR
+   Right sidebar used with main content layout
+----------------------------------------------- */
+
+/* Page with sidebar two column grid */
+.page-with-sidebar {
+    display: grid;                        /* CSS grid */
+    grid-template-columns: 1fr 300px;    /* Main content and fixed sidebar */
+    gap: 3rem;                            /* Gap between columns */
+    align-items: start;                   /* Align to top */
+}
+
+/* Sidebar wrapper */
+.sidebar {
+    position: sticky;   /* Stick sidebar on scroll */
+    top: 90px;          /* Below fixed header */
+}
+
+/* Individual sidebar widget box */
+.sidebar-widget {
+    background-color: var(--white);    /* White background */
+    border: 1px solid var(--border);   /* Subtle border */
+    padding: 1.5rem;                   /* Inner padding */
+    margin-bottom: 2rem;               /* Space between widgets */
+}
+
+/* Sidebar widget heading */
+.sidebar-widget h4 {
+    font-family: var(--font-serif);    /* Serif font */
+    font-size: 1rem;                   /* Medium heading */
+    font-weight: 400;                  /* Light weight */
+    color: var(--text);                /* Dark text */
+    margin-bottom: 1rem;               /* Space below heading */
+    padding-bottom: 0.6rem;            /* Space before border */
+    border-bottom: 2px solid var(--gold); /* Gold underline */
+    letter-spacing: 0.03em;            /* Slight spacing */
+}
+
+/* Sidebar list item */
+.sidebar-widget ul li {
+    padding: 0.4rem 0;                         /* Vertical padding */
+    border-bottom: 1px solid var(--border);    /* Divider between items */
+    font-size: 0.9rem;                         /* Small text */
+}
+
+/* Remove border from last sidebar list item */
+.sidebar-widget ul li:last-child {
+    border-bottom: none; /* No border on last item */
+}
+
+/* Sidebar list link */
+.sidebar-widget ul li a {
+    color: var(--text-light);              /* Light grey text */
+    transition: color var(--transition);   /* Smooth hover */
+    display: flex;                         /* Flex for arrow icon */
+    justify-content: space-between;        /* Space between text and arrow */
+    align-items: center;                   /* Vertically center */
+}
+
+/* Sidebar link hover turns gold */
+.sidebar-widget ul li a:hover {
+    color: var(--gold); /* Gold on hover */
+}
+
+/* Arrow indicator on sidebar links */
+.sidebar-widget ul li a::after {
+    content: '\203A';   /* Right angle bracket character */
+    font-size: 1rem;    /* Arrow size */
+    color: var(--gold); /* Gold color */
+}
+
+/* -----------------------------------------------
+   NEWSLETTER SECTION
+   Full width newsletter signup band
+----------------------------------------------- */
+
+/* Newsletter section dark background band */
+.newsletter-section {
+    background-color: var(--dark);            /* Dark background */
+    border-top: 1px solid rgba(201,168,76,0.2);    /* Top gold border */
+    border-bottom: 1px solid rgba(201,168,76,0.2); /* Bottom gold border */
+    padding: 4rem 2rem;                       /* Section padding */
+    text-align: center;                       /* Center content */
+}
+
+/* Newsletter section heading */
+.newsletter-section h2 {
+    font-family: var(--font-serif); /* Serif font */
+    font-size: 2rem;                /* Large heading */
+    font-weight: 400;               /* Light weight */
+    color: var(--white);            /* White text */
+    margin-bottom: 0.75rem;        /* Space below heading */
+}
+
+/* Newsletter section description */
+.newsletter-section p {
+    color: rgba(255,255,255,0.6); /* Subtle white text */
+    font-size: 0.95rem;           /* Slightly small */
+    margin-bottom: 2rem;           /* Space before form */
+}
+
+/* Newsletter form input and button row */
+.newsletter-form-wrap {
+    display: flex;           /* Horizontal flex */
+    justify-content: center; /* Center the form */
+    gap: 0.75rem;            /* Space between input and button */
+    flex-wrap: wrap;         /* Wrap on mobile */
+    max-width: 480px;        /* Limit form width */
+    margin: 0 auto;          /* Center horizontally */
+}
+
+/* Newsletter email input */
+.newsletter-form-wrap input {
+    flex: 1;                              /* Grow to fill space */
+    min-width: 200px;                    /* Minimum input width */
+    padding: 0.75rem 1rem;              /* Inner padding */
+    font-size: 0.9rem;                   /* Text size */
+    background-color: rgba(255,255,255,0.08); /* Subtle light bg */
+    border: 1px solid rgba(201,168,76,0.3);   /* Gold border */
+    color: var(--white);                 /* White text */
+    outline: none;                       /* Remove outline */
+    border-radius: var(--radius);        /* Small radius */
+    font-family: var(--font-sans);       /* Sans font */
+}
+
+/* Newsletter input placeholder text */
+.newsletter-form-wrap input::placeholder {
+    color: rgba(255,255,255,0.35); /* Subtle placeholder */
+}
+
+/* Newsletter input focus state */
+.newsletter-form-wrap input:focus {
+    border-color: var(--gold);    /* Gold border on focus */
+}
+
+/* -----------------------------------------------
+   SITE FOOTER
+   Full site footer with grid columns
+----------------------------------------------- */
+
+/* Footer dark background */
+.site-footer {
+    background-color: var(--black);              /* Deep black background */
+    border-top: 1px solid rgba(201,168,76,0.2); /* Top gold border */
+    padding: 4rem 2rem 0;                        /* Padding top and sides */
+}
+
+/* Footer four column grid */
+.footer-grid {
+    display: grid;                           /* CSS grid */
+    grid-template-columns: 2fr 1fr 1fr 1.5fr; /* Unequal columns */
+    gap: 3rem;                               /* Gap between columns */
+    max-width: 1200px;                       /* Max width */
+    margin: 0 auto;                          /* Center horizontally */
+    padding-bottom: 3rem;                    /* Space before bottom bar */
+    border-bottom: 1px solid rgba(255,255,255,0.06); /* Subtle divider */
+}
+
+/* Footer column */
+.footer-col h4 {
+    font-size: 0.8rem;             /* Small heading */
+    letter-spacing: 0.15em;       /* Wide spacing */
+    text-transform: uppercase;     /* All caps */
+    color: var(--gold);            /* Gold color */
+    margin-bottom: 1.2rem;        /* Space below heading */
+}
+
+/* Footer column description text */
+.footer-desc {
+    font-size: 0.88rem;              /* Small text */
+    color: rgba(255,255,255,0.45); /* Subtle white */
+    line-height: 1.7;               /* Comfortable reading */
+    margin-bottom: 1.2rem;          /* Space below text */
+}
+
+/* Footer navigation list item */
+.footer-col ul li {
+    margin-bottom: 0.6rem; /* Space between links */
+}
+
+/* Footer navigation link */
+.footer-col ul li a {
+    font-size: 0.88rem;                    /* Small text */
+    color: rgba(255,255,255,0.5);         /* Subtle white */
+    transition: color var(--transition);   /* Smooth hover */
+}
+
+/* Footer link hover turns gold */
+.footer-col ul li a:hover {
+    color: var(--gold); /* Gold on hover */
+}
+
+/* Footer newsletter description text */
+.footer-col > p {
+    font-size: 0.85rem;              /* Small text */
+    color: rgba(255,255,255,0.45); /* Subtle white */
+    margin-bottom: 1rem;             /* Space before form */
+    line-height: 1.6;                /* Comfortable reading */
+}
+
+/* -----------------------------------------------
+   FOOTER LOGO
+   Logo in footer column
+----------------------------------------------- */
+
+/* Footer logo flex row */
+.footer-logo {
+    display: flex;        /* Horizontal flex */
+    align-items: center;  /* Vertically center */
+    gap: 0.6rem;          /* Space between icon and text */
+    margin-bottom: 1rem;  /* Space below logo */
+}
+
+/* Footer logo SVG icon size */
+.footer-logo-icon {
+    width: 28px;  /* Icon width */
+    height: 28px; /* Icon height */
+}
+
+/* Footer logo text */
+.footer-logo span {
+    font-family: var(--font-serif);       /* Serif font */
+    font-size: 1.1rem;                    /* Medium size */
+    color: var(--white);                  /* White text */
+    letter-spacing: 0.04em;              /* Slight spacing */
+}
+
+/* -----------------------------------------------
+   SOCIAL LINKS
+   Icon row for social media in footer
+----------------------------------------------- */
+
+/* Social links horizontal flex row */
+.social-links {
+    display: flex;  /* Horizontal flex */
+    gap: 0.75rem;   /* Space between icons */
+}
+
+/* Social icon link */
+.social-links a {
+    width: 36px;                              /* Circle size */
+    height: 36px;                             /* Circle size */
+    border-radius: 50%;                       /* Full circle */
+    border: 1px solid rgba(201,168,76,0.3); /* Gold border */
+    display: flex;                            /* Center icon */
+    align-items: center;                      /* Vertically center */
+    justify-content: center;                  /* Horizontally center */
+    color: rgba(255,255,255,0.5);            /* Subtle white icon */
+    transition: all var(--transition);        /* Smooth hover */
+}
+
+/* Social icon hover - gold fill */
+.social-links a:hover {
+    background-color: var(--gold);  /* Gold background on hover */
+    border-color: var(--gold);      /* Gold border */
+    color: var(--black);            /* Dark icon on hover */
+}
+
+/* Social icon SVG size */
+.social-links svg {
+    width: 15px;  /* Icon size */
+    height: 15px; /* Icon size */
+}
+
+/* -----------------------------------------------
+   FOOTER BOTTOM BAR
+   Copyright text at very bottom of footer
+----------------------------------------------- */
+
+/* Footer bottom copyright bar */
+.footer-bottom {
+    text-align: center;   /* Center text */
+    padding: 1.5rem 0;    /* Vertical padding */
+    max-width: 1200px;    /* Max width */
+    margin: 0 auto;       /* Center horizontally */
+}
+
+/* Footer copyright text */
+.footer-bottom p {
+    font-size: 0.8rem;                    /* Small text */
+    color: rgba(255,255,255,0.25);       /* Very subtle white */
+    letter-spacing: 0.05em;              /* Slight spacing */
+}
