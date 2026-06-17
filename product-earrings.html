@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<!-- HTML5 document declaration -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>South Sea Pearl Drops - Eastwood Jewellers</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+    <div class="logo">
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none">
+            <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" stroke="#c9a84c" stroke-width="2" fill="none"/>
+            <polygon points="20,8 32,16 32,24 20,32 8,24 8,16" stroke="#c9a84c" stroke-width="1" fill="rgba(201,168,76,0.1)"/>
+        </svg>
+        <a href="index.html" class="logo-text">Eastwood Jewellers</a>
+    </div>
+    <button class="hamburger" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    <nav>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#collections" class="active">Collections</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- PRODUCT DETAIL -->
+<section class="section-pad" style="margin-top:70px;">
+    <div class="container">
+        <a href="index.html#collections" class="back-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15,18 9,12 15,6"/></svg>
+            Back to Collections
+        </a>
+
+        <div class="product-layout">
+
+            <!-- LEFT: Real jewellery images from Unsplash -->
+            <div>
+                <div class="product-img-main">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800&q=80"
+                         alt="South Sea Pearl Drop Earrings" id="main-product-img">
+                </div>
+                <div class="product-thumbs">
+                    <img class="product-thumb active"
+                         src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=200&q=80"
+                         alt="Pearl Earrings view 1"
+                         onclick="changeImage(this,'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800&q=80')">
+                    <img class="product-thumb"
+                         src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=200&q=80"
+                         alt="Pearl Earrings view 2"
+                         onclick="changeImage(this,'https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=800&q=80')">
+                    <img class="product-thumb"
+                         src="https://images.unsplash.com/photo-1573408301185-9519f94816b5?w=200&q=80"
+                         alt="Pearl Earrings view 3"
+                         onclick="changeImage(this,'https://images.unsplash.com/photo-1573408301185-9519f94816b5?w=800&q=80')">
+                </div>
+            </div>
+
+            <!-- RIGHT: Product info -->
+            <div class="product-info">
+                <span class="product-category">Earrings</span>
+                <h1>South Sea Pearl Drops</h1>
+                <span class="product-price">From $1,100</span>
+                <div class="product-divider"></div>
+                <p class="product-desc">
+                    Lustrous South Sea pearls suspended from 18k yellow gold hooks. These drop earrings
+                    are a classic of understated luxury, pairing beautifully with both formal evening
+                    wear and elegant daytime ensembles.
+                </p>
+                <p class="product-desc">
+                    Each pearl is hand-selected for its exceptional lustre, smooth surface, and round
+                    symmetry. South Sea pearls are among the rarest and most coveted in the world,
+                    prized for their large size and natural satin sheen.
+                </p>
+                <div class="product-divider"></div>
+                <div class="product-specs">
+                    <div class="spec-row"><span class="spec-label">Metal</span><span class="spec-value">18k Yellow Gold</span></div>
+                    <div class="spec-row"><span class="spec-label">Pearl Type</span><span class="spec-value">South Sea Cultured Pearl</span></div>
+                    <div class="spec-row"><span class="spec-label">Pearl Size</span><span class="spec-value">10mm - 12mm</span></div>
+                    <div class="spec-row"><span class="spec-label">Pearl Colour</span><span class="spec-value">White / Silver / Gold</span></div>
+                    <div class="spec-row"><span class="spec-label">Lustre Grade</span><span class="spec-value">AAA (Excellent)</span></div>
+                    <div class="spec-row"><span class="spec-label">Hook Style</span><span class="spec-value">18k Gold Shepherd Hook</span></div>
+                    <div class="spec-row"><span class="spec-label">Drop Length</span><span class="spec-value">30mm</span></div>
+                </div>
+                <div class="product-actions">
+                    <a href="contact.html" class="btn btn-primary">Enquire About This Piece</a>
+                    <a href="contact.html" class="btn btn-outline" style="color:#2c2c2c;border-color:#2c2c2c;">Book a Consultation</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- RELATED PRODUCTS -->
+<section class="related-section">
+    <div class="container">
+        <h2 class="section-title text-center">You May Also Like</h2>
+        <div class="title-divider"></div>
+        <div class="related-grid">
+            <div class="collection-card"><div class="card-img"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&q=80" alt="Ring" style="width:100%;height:200px;object-fit:cover;"></div><div class="card-body"><p class="card-category">Rings</p><h3>Eternal Diamond Ring</h3><div class="card-footer"><span class="card-price">From $3,200</span><a href="product-ring.html" class="card-link">View</a></div></div></div>
+            <div class="collection-card"><div class="card-img"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&q=80" alt="Necklace" style="width:100%;height:200px;object-fit:cover;"></div><div class="card-body"><p class="card-category">Necklaces</p><h3>Golden Teardrop Pendant</h3><div class="card-footer"><span class="card-price">From $980</span><a href="product-necklace.html" class="card-link">View</a></div></div></div>
+            <div class="collection-card"><div class="card-img"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80" alt="Bracelet" style="width:100%;height:200px;object-fit:cover;"></div><div class="card-body"><p class="card-category">Bracelets</p><h3>Sapphire Tennis Bracelet</h3><div class="card-footer"><span class="card-price">From $2,450</span><a href="product-bracelet.html" class="card-link">View</a></div></div></div>
+            <div class="collection-card"><div class="card-img"><img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&q=80" alt="Ruby Ring" style="width:100%;height:200px;object-fit:cover;"></div><div class="card-body"><p class="card-category">Rings</p><h3>Burmese Ruby Ring</h3><div class="card-footer"><span class="card-price">From $4,800</span><a href="product-ruby.html" class="card-link">View</a></div></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col"><div class="footer-logo"><svg viewBox="0 0 40 40" fill="none" class="footer-logo-icon"><polygon points="20,2 38,14 38,26 20,38 2,26 2,14" stroke="#c9a84c" stroke-width="2" fill="none"/></svg><span>Eastwood Jewellers</span></div><p class="footer-desc">Crafting timeless pieces since 1987.</p></div>
+            <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="index.html#collections">Collections</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+            <div class="footer-col"><h4>Services</h4><ul><li><a href="contact.html">Custom Design</a></li><li><a href="contact.html">Jewellery Repair</a></li></ul></div>
+            <div class="footer-col"><h4>Newsletter</h4><form id="newsletter-form" class="newsletter-form-wrap" novalidate><input type="email" id="newsletter-email" placeholder="Your email address"><button type="submit" class="btn btn-gold">Subscribe</button></form></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2024 Eastwood Jewellers. All rights reserved.</p></div>
+    </div>
+</footer>
+
+<script>
+    // Switches main product image on thumbnail click
+    function changeImage(thumb, src) {
+        document.getElementById('main-product-img').src = src;
+        document.querySelectorAll('.product-thumb').forEach(t => t.classList.remove('active'));
+        thumb.classList.add('active');
+    }
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

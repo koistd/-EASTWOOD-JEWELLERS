@@ -1587,3 +1587,193 @@ a {
     color: rgba(255,255,255,0.25);       /* Very subtle white */
     letter-spacing: 0.05em;              /* Slight spacing */
 }
+
+/* -----------------------------------------------
+   PRODUCT DETAIL PAGE
+   Layout and styles for individual product pages
+----------------------------------------------- */
+
+/* Product detail two column layout */
+.product-layout {
+    display: grid;                        /* CSS grid */
+    grid-template-columns: 1fr 1fr;      /* Two equal columns */
+    gap: 4rem;                            /* Gap between image and info */
+    align-items: start;                   /* Align to top */
+    margin-top: 3rem;                     /* Space above layout */
+}
+
+/* Product main image wrapper */
+.product-img-main {
+    position: relative;                   /* Positioning context */
+    overflow: hidden;                     /* Clip image */
+    border-radius: var(--radius);         /* Small radius */
+    border: 1px solid var(--border);      /* Subtle border */
+}
+
+/* Product main image */
+.product-img-main img {
+    width: 100%;                          /* Full width */
+    height: 520px;                        /* Fixed height */
+    object-fit: cover;                    /* Cover without distortion */
+    display: block;                       /* Block display */
+    transition: transform 0.6s ease;     /* Smooth zoom on hover */
+}
+
+/* Zoom image on hover */
+.product-img-main:hover img {
+    transform: scale(1.04);              /* Slight zoom */
+}
+
+/* Thumbnail image row below main image */
+.product-thumbs {
+    display: flex;       /* Horizontal flex */
+    gap: 0.75rem;        /* Space between thumbs */
+    margin-top: 1rem;    /* Space above thumbs */
+}
+
+/* Individual thumbnail */
+.product-thumb {
+    width: 80px;                          /* Thumb width */
+    height: 80px;                         /* Thumb height */
+    object-fit: cover;                    /* Cover crop */
+    border: 2px solid var(--border);      /* Default border */
+    cursor: pointer;                      /* Pointer cursor */
+    transition: border-color var(--transition); /* Smooth hover */
+    border-radius: var(--radius);         /* Small radius */
+}
+
+/* Active thumbnail gold border */
+.product-thumb.active,
+.product-thumb:hover {
+    border-color: var(--gold);            /* Gold border on active/hover */
+}
+
+/* Product info right column */
+.product-info {
+    padding-top: 0.5rem;                  /* Slight top padding */
+}
+
+/* Product category label */
+.product-category {
+    font-size: 0.75rem;                   /* Small text */
+    letter-spacing: 0.18em;              /* Wide spacing */
+    text-transform: uppercase;            /* All caps */
+    color: var(--gold);                   /* Gold color */
+    margin-bottom: 0.5rem;               /* Space below */
+    display: block;                       /* Block element */
+}
+
+/* Product name heading */
+.product-info h1 {
+    font-family: var(--font-serif);       /* Serif font */
+    font-size: 2rem;                      /* Large heading */
+    font-weight: 400;                     /* Light weight */
+    color: var(--text);                   /* Dark text */
+    margin-bottom: 0.75rem;              /* Space below */
+    line-height: 1.3;                     /* Tight line height */
+}
+
+/* Product price */
+.product-price {
+    font-family: var(--font-serif);       /* Serif font */
+    font-size: 1.6rem;                    /* Large price */
+    color: var(--gold-dark);              /* Dark gold color */
+    margin-bottom: 1.5rem;               /* Space below */
+    display: block;                       /* Block element */
+}
+
+/* Gold divider line */
+.product-divider {
+    width: 100%;                          /* Full width */
+    height: 1px;                          /* Thin line */
+    background-color: var(--border);      /* Border color */
+    margin: 1.5rem 0;                     /* Vertical spacing */
+}
+
+/* Product description text */
+.product-desc {
+    color: var(--text-light);             /* Light grey text */
+    line-height: 1.8;                     /* Comfortable reading */
+    margin-bottom: 1.5rem;               /* Space below */
+    font-size: 0.95rem;                   /* Slightly small */
+}
+
+/* Product specifications list */
+.product-specs {
+    margin-bottom: 2rem;                  /* Space below */
+}
+
+/* Spec row: label and value */
+.spec-row {
+    display: flex;                        /* Horizontal flex */
+    justify-content: space-between;       /* Space between label and value */
+    padding: 0.6rem 0;                    /* Vertical padding */
+    border-bottom: 1px solid var(--border); /* Divider line */
+    font-size: 0.9rem;                    /* Small text */
+}
+
+/* Spec label */
+.spec-label {
+    color: var(--text-light);             /* Light grey */
+    font-weight: 500;                     /* Medium weight */
+}
+
+/* Spec value */
+.spec-value {
+    color: var(--text);                   /* Dark text */
+    font-weight: 400;                     /* Normal weight */
+}
+
+/* Product action buttons row */
+.product-actions {
+    display: flex;                        /* Horizontal flex */
+    gap: 1rem;                            /* Space between buttons */
+    flex-wrap: wrap;                      /* Wrap on small screens */
+    margin-top: 2rem;                     /* Space above buttons */
+}
+
+/* Back to collections link */
+.back-link {
+    display: inline-flex;                 /* Inline flex */
+    align-items: center;                  /* Vertically center */
+    gap: 0.4rem;                          /* Space between arrow and text */
+    font-size: 0.82rem;                   /* Small text */
+    letter-spacing: 0.08em;              /* Slight spacing */
+    text-transform: uppercase;            /* All caps */
+    color: var(--text-light);             /* Light grey */
+    margin-bottom: 2rem;                  /* Space below */
+    transition: color var(--transition);  /* Smooth hover */
+}
+
+/* Back link hover turns gold */
+.back-link:hover {
+    color: var(--gold);                   /* Gold on hover */
+}
+
+/* Related products section */
+.related-section {
+    background-color: var(--off-white);   /* Light background */
+    padding: 4rem 2rem;                   /* Section padding */
+}
+
+/* Related products grid - 4 columns */
+.related-grid {
+    display: grid;                                   /* CSS grid */
+    grid-template-columns: repeat(4, 1fr);          /* Four columns */
+    gap: 1.5rem;                                     /* Gap between cards */
+    margin-top: 2rem;                                /* Space above grid */
+}
+
+/* Product detail image responsive */
+@media (max-width: 768px) {
+    .product-layout {
+        grid-template-columns: 1fr;                  /* Single column on mobile */
+        gap: 2rem;                                   /* Smaller gap */
+    }
+    .product-img-main img {
+        height: 320px;                               /* Shorter image on mobile */
+    }
+    .related-grid {
+        grid-template-columns: repeat(2, 1fr);       /* Two columns on mobile */
+    }
+}

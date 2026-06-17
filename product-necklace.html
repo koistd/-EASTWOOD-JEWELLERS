@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<!-- HTML5 document declaration -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Teardrop Pendant - Eastwood Jewellers</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+    <div class="logo">
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" stroke="#c9a84c" stroke-width="2" fill="none"/>
+            <polygon points="20,8 32,16 32,24 20,32 8,24 8,16" stroke="#c9a84c" stroke-width="1" fill="rgba(201,168,76,0.1)"/>
+        </svg>
+        <a href="index.html" class="logo-text">Eastwood Jewellers</a>
+    </div>
+    <button class="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+    </button>
+    <nav>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#collections" class="active">Collections</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- PRODUCT DETAIL -->
+<section class="section-pad" style="margin-top:70px;">
+    <div class="container">
+
+        <!-- Back link -->
+        <a href="index.html#collections" class="back-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15,18 9,12 15,6"/>
+            </svg>
+            Back to Collections
+        </a>
+
+        <div class="product-layout">
+
+            <!-- LEFT: Images -->
+            <div>
+                <!-- Main product image loaded from Unsplash free CDN -->
+                <div class="product-img-main">
+                    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&q=80"
+                         alt="Golden Teardrop Pendant" id="main-product-img">
+                </div>
+                <!-- Thumbnail row -->
+                <div class="product-thumbs">
+                    <img class="product-thumb active"
+                         src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=200&q=80"
+                         alt="Pendant Front"
+                         onclick="changeImage(this,'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&q=80')">
+                    <img class="product-thumb"
+                         src="https://images.unsplash.com/photo-1573408301185-9519f94816b5?w=200&q=80"
+                         alt="Pendant Close Up"
+                         onclick="changeImage(this,'https://images.unsplash.com/photo-1573408301185-9519f94816b5?w=800&q=80')">
+                    <img class="product-thumb"
+                         src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=200&q=80"
+                         alt="Pendant on neck"
+                         onclick="changeImage(this,'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&q=80')">
+                </div>
+            </div>
+
+            <!-- RIGHT: Info -->
+            <div class="product-info">
+                <span class="product-category">Necklaces</span>
+                <h1>Golden Teardrop Pendant</h1>
+                <span class="product-price">From $980</span>
+                <div class="product-divider"></div>
+                <p class="product-desc">
+                    An 18k yellow gold teardrop pendant suspended from a delicate fine trace chain.
+                    This timeless piece transitions effortlessly from day to evening wear, making it
+                    one of our most beloved and versatile designs.
+                </p>
+                <p class="product-desc">
+                    The pendant features a hand-polished smooth surface that catches the light
+                    beautifully. Available with an optional diamond accent at the centre for added
+                    brilliance.
+                </p>
+                <div class="product-divider"></div>
+                <div class="product-specs">
+                    <div class="spec-row">
+                        <span class="spec-label">Metal</span>
+                        <span class="spec-value">18k Yellow Gold</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Chain Length</span>
+                        <span class="spec-value">16 inch / 18 inch (selectable)</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Pendant Size</span>
+                        <span class="spec-value">18mm x 12mm</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Chain Type</span>
+                        <span class="spec-value">Fine Trace Chain</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Clasp</span>
+                        <span class="spec-value">Spring Ring Clasp</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Optional Accent</span>
+                        <span class="spec-value">0.05ct Diamond Centre</span>
+                    </div>
+                </div>
+                <div class="product-actions">
+                    <a href="contact.html" class="btn btn-primary">Enquire About This Piece</a>
+                    <a href="contact.html" class="btn btn-outline" style="color:#2c2c2c;border-color:#2c2c2c;">Book a Consultation</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- RELATED PRODUCTS -->
+<section class="related-section">
+    <div class="container">
+        <h2 class="section-title text-center">You May Also Like</h2>
+        <div class="title-divider"></div>
+        <div class="related-grid">
+            <div class="collection-card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&q=80" alt="Diamond Ring" style="width:100%;height:200px;object-fit:cover;">
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Rings</p>
+                    <h3>Eternal Diamond Ring</h3>
+                    <div class="card-footer">
+                        <span class="card-price">From $3,200</span>
+                        <a href="product-ring.html" class="card-link">View</a>
+                    </div>
+                </div>
+            </div>
+            <div class="collection-card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&q=80" alt="Pearl Earrings" style="width:100%;height:200px;object-fit:cover;">
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Earrings</p>
+                    <h3>South Sea Pearl Drops</h3>
+                    <div class="card-footer">
+                        <span class="card-price">From $1,100</span>
+                        <a href="product-earrings.html" class="card-link">View</a>
+                    </div>
+                </div>
+            </div>
+            <div class="collection-card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80" alt="Bracelet" style="width:100%;height:200px;object-fit:cover;">
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Bracelets</p>
+                    <h3>Sapphire Tennis Bracelet</h3>
+                    <div class="card-footer">
+                        <span class="card-price">From $2,450</span>
+                        <a href="product-bracelet.html" class="card-link">View</a>
+                    </div>
+                </div>
+            </div>
+            <div class="collection-card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&q=80" alt="Ruby Ring" style="width:100%;height:200px;object-fit:cover;">
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Rings</p>
+                    <h3>Burmese Ruby Ring</h3>
+                    <div class="card-footer">
+                        <span class="card-price">From $4,800</span>
+                        <a href="product-ruby.html" class="card-link">View</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="footer-logo-icon">
+                        <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" stroke="#c9a84c" stroke-width="2" fill="none"/>
+                    </svg>
+                    <span>Eastwood Jewellers</span>
+                </div>
+                <p class="footer-desc">Crafting timeless pieces since 1987.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#collections">Collections</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="contact.html">Custom Design</a></li>
+                    <li><a href="contact.html">Jewellery Repair</a></li>
+                    <li><a href="contact.html">Ring Sizing</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for exclusive offers.</p>
+                <form id="newsletter-form" class="newsletter-form-wrap" novalidate>
+                    <input type="email" id="newsletter-email" placeholder="Your email address">
+                    <button type="submit" class="btn btn-gold">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Eastwood Jewellers. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Switches main product image when thumbnail is clicked
+    function changeImage(thumb, src) {
+        document.getElementById('main-product-img').src = src;
+        document.querySelectorAll('.product-thumb').forEach(t => t.classList.remove('active'));
+        thumb.classList.add('active');
+    }
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

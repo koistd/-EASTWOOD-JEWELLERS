@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<!-- HTML5 document declaration -->
+<html lang="en">
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+    <!-- Responsive viewport meta tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page title -->
+    <title>Eternal Diamond Ring - Eastwood Jewellers</title>
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Responsive stylesheet -->
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ================================================
+     HEADER - Fixed navigation bar
+================================================ -->
+<header class="site-header">
+    <div class="logo">
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" stroke="#c9a84c" stroke-width="2" fill="none"/>
+            <polygon points="20,8 32,16 32,24 20,32 8,24 8,16" stroke="#c9a84c" stroke-width="1" fill="rgba(201,168,76,0.1)"/>
+        </svg>
+        <a href="index.html" class="logo-text">Eastwood Jewellers</a>
+    </div>
+    <button class="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+    </button>
+    <nav>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#collections" class="active">Collections</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ================================================
+     PRODUCT DETAIL SECTION
+================================================ -->
+<section class="section-pad" style="margin-top:70px;">
+    <div class="container">
+
+        <!-- Back link to collections -->
+        <a href="index.html#collections" class="back-link">
+            <!-- Left arrow SVG icon -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15,18 9,12 15,6"/>
+            </svg>
+            Back to Collections
+        </a>
+
+        <!-- Two column product layout -->
+        <div class="product-layout">
+
+            <!-- LEFT: Product images -->
+            <div>
+                <!-- Main large product image from Unsplash free CDN -->
+                <div class="product-img-main">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800&q=80"
+                         alt="Eternal Diamond Ring - Eastwood Jewellers"
+                         id="main-product-img">
+                </div>
+                <!-- Thumbnail images row -->
+                <div class="product-thumbs">
+                    <!-- Thumb 1 - active by default -->
+                    <img class="product-thumb active"
+                         src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=200&q=80"
+                         alt="Diamond Ring Front View"
+                         onclick="changeImage(this, 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800&q=80')">
+                    <!-- Thumb 2 -->
+                    <img class="product-thumb"
+                         src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=200&q=80"
+                         alt="Diamond Ring Side View"
+                         onclick="changeImage(this, 'https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=800&q=80')">
+                    <!-- Thumb 3 -->
+                    <img class="product-thumb"
+                         src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=200&q=80"
+                         alt="Diamond Ring Detail"
+                         onclick="changeImage(this, 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=800&q=80')">
+                </div>
+            </div>
+
+            <!-- RIGHT: Product information -->
+            <div class="product-info">
+                <!-- Product category label -->
+                <span class="product-category">Rings</span>
+                <!-- Product name -->
+                <h1>Eternal Diamond Ring</h1>
+                <!-- Product price -->
+                <span class="product-price">From $3,200</span>
+
+                <div class="product-divider"></div>
+
+                <!-- Product description -->
+                <p class="product-desc">
+                    A brilliant-cut solitaire diamond set in 18k white gold. The Eternal Diamond Ring
+                    is the pinnacle of engagement ring design. Each stone is hand-selected by our
+                    master gemologist for cut, clarity, colour, and carat weight to ensure maximum
+                    brilliance and fire.
+                </p>
+                <p class="product-desc">
+                    The setting features six hand-crafted prongs that hold the diamond securely while
+                    allowing maximum light to pass through the stone. Available in white gold, yellow
+                    gold, and rose gold.
+                </p>
+
+                <div class="product-divider"></div>
+
+                <!-- Product specifications table -->
+                <div class="product-specs">
+                    <div class="spec-row">
+                        <span class="spec-label">Metal</span>
+                        <span class="spec-value">18k White Gold</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Stone</span>
+                        <span class="spec-value">Round Brilliant Diamond</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Carat Weight</span>
+                        <span class="spec-value">0.5ct - 2.0ct (selectable)</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Clarity</span>
+                        <span class="spec-value">VS1 - VVS2</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Colour Grade</span>
+                        <span class="spec-value">D - F</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Certification</span>
+                        <span class="spec-value">GIA Certified</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Ring Sizes</span>
+                        <span class="spec-value">4 - 12 (custom available)</span>
+                    </div>
+                </div>
+
+                <!-- Action buttons -->
+                <div class="product-actions">
+                    <a href="contact.html" class="btn btn-primary">Enquire About This Piece</a>
+                    <a href="contact.html" class="btn btn-outline" style="color:#2c2c2c; border-color:#2c2c2c;">Book a Consultation</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     RELATED PRODUCTS SECTION
+================================================ -->
+<section class="related-section">
+    <div class="container">
+        <h2 class="section-title text-center">You May Also Like</h2>
+        <div class="title-divider"></div>
+
+        <!-- Four related product cards -->
+        <div class="related-grid">
+
+            <!-- Related 1: Necklace -->
+            <div class="collection-card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&q=80"
+                         alt="Golden Teardrop Pendant" style="width:100%;height:200px;object-fit:cover;">
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Necklaces</p>
+                    <h3>Golden Teardrop Pendant</h3>
+                    <div class="card-footer">
+                        <span class="card-price">From $980</span>
+                        <a href="product-necklace.html" class="card-link">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related 2: Bracelet -->
+            <div class="collection-card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80"
+                         alt="Sapphire Tennis Bracelet" style="width:100%;height:200px;object-fit:cover;">
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Bracelets</p>
+                    <h3>Sapphire Tennis Bracelet</h3>
+                    <div class="card-footer">
+                        <span class="card-price">From $2,450</span>
+                        <a href="product-bracelet.html" class="card-link">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related 3: Earrings -->
+            <div class="collection-card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&q=80"
+                         alt="South Sea Pearl Drops" style="width:100%;height:200px;object-fit:cover;">
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Earrings</p>
+                    <h3>South Sea Pearl Drops</h3>
+                    <div class="card-footer">
+                        <span class="card-price">From $1,100</span>
+                        <a href="product-earrings.html" class="card-link">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related 4: Ruby Ring -->
+            <div class="collection-card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&q=80"
+                         alt="Burmese Ruby Cocktail Ring" style="width:100%;height:200px;object-fit:cover;">
+                </div>
+                <div class="card-body">
+                    <p class="card-category">Rings</p>
+                    <h3>Burmese Ruby Cocktail Ring</h3>
+                    <div class="card-footer">
+                        <span class="card-price">From $4,800</span>
+                        <a href="product-ruby.html" class="card-link">View</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     FOOTER
+================================================ -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="footer-logo-icon">
+                        <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" stroke="#c9a84c" stroke-width="2" fill="none"/>
+                    </svg>
+                    <span>Eastwood Jewellers</span>
+                </div>
+                <p class="footer-desc">Crafting timeless pieces since 1987. Every jewel tells a story.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#collections">Collections</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="contact.html">Custom Design</a></li>
+                    <li><a href="contact.html">Jewellery Repair</a></li>
+                    <li><a href="contact.html">Ring Sizing</a></li>
+                    <li><a href="contact.html">Engraving</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for exclusive offers and new arrivals.</p>
+                <form id="newsletter-form" class="newsletter-form-wrap" novalidate>
+                    <input type="email" id="newsletter-email" placeholder="Your email address">
+                    <button type="submit" class="btn btn-gold">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Eastwood Jewellers. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- JavaScript for thumbnail image switching -->
+<script>
+    // Function to switch main product image when thumbnail is clicked
+    function changeImage(thumb, src) {
+        document.getElementById('main-product-img').src = src; // Update main image src
+        document.querySelectorAll('.product-thumb').forEach(t => t.classList.remove('active')); // Remove active from all
+        thumb.classList.add('active'); // Add active to clicked thumb
+    }
+</script>
+<!-- Main JS file -->
+<script src="js/main.js"></script>
+</body>
+</html>
